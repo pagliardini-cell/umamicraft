@@ -1744,7 +1744,6 @@
   
 
     const defaultDocTitle = document.title;
-    let currentModalRecipeId = null;
 
     function openModal(recipeId, updateHistory = true) {
       const r = allRecipes.find(x => x.id === recipeId);
@@ -1763,10 +1762,6 @@
 
       // Inyectar Schema.org JSON-LD para motores de busqueda y crawlers
       injectRecipeSchema(r);
-
-      const r = allRecipes.find(x => x.id === recipeId);
-      if (!r) return;
-      currentModalRecipeId = recipeId;
 
       baseServings = parseInt(r.servings, 10) || 4;
       currentServings = baseServings;
