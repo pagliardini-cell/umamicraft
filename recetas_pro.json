@@ -97788,5 +97788,105 @@
     "cook_time": "15 min",
     "servings": "4 porciones",
     "difficulty": "Media"
+  },
+  {
+    "id": 917,
+    "title": "Pan de Papa Relleno de Queso (Argentina)",
+    "category": "Panadería & Masas",
+    "country": "Argentina",
+    "prep_time": "15 min",
+    "cook_time": "10 min",
+    "calories": "380 kcal por porción",
+    "servings": "2 porciones",
+    "image": "https://lh3.googleusercontent.com/-paLMUw_2ISk/awsyjs12QhI/AAAAAAAQD58/i50r5nW9cTAChaGDNyyA5fK32zjdoqZHQCNcBGAsYHQ/s1600/pan_de_papa_relleno_queso.jpg",
+    "tags": [
+      "Pan de papa",
+      "Queso derretido",
+      "Sin horno",
+      "A la sartén",
+      "Recetas con papa",
+      "Masa casera",
+      "Merienda salada",
+      "Comida económica",
+      "Street food"
+    ],
+    "story": "Inspirado en los populares panes planos rellenos de la cocina callejera asiática contemporánea, este bocado fue rápidamente adoptado por el recetario hogareño rioplatense como un recurso noble y accesible de cocción directa sobre hornalla. Su masa elástica y dorada en sartén de hierro custodia un puré cremoso ligado con queso fundente, transformando ingredientes elementales de despensa en un plato de confort absoluto.",
+    "notes": "Mi secreto para este plato: cocinalo tapado a fuego muy bajo los primeros 4 minutos; el vapor contenido en la sartén asegura que el calor penetre al corazón de la masa y funda la mozzarella por completo antes de que la base se dore en exceso. Apenas lo des vuelta, doralo destapado con una nuez adicional de manteca para lograr una costra crocante y brillante.",
+    "ingredient_groups": [
+      {
+        "name": "Masa Casera",
+        "ingredients": [
+          "90 g de harina común (0000)",
+          "55 ml de leche tibia",
+          "1 cucharada de aceite neutro",
+          "1/2 cucharadita de sal fina"
+        ]
+      },
+      {
+        "name": "Relleno Cremoso",
+        "ingredients": [
+          "1 papa grande (aprox. 200 g), hervida y pisada en caliente",
+          "2 cucharadas colmadas de queso crema",
+          "120 g de queso mozzarella o queso en hebras para fundir",
+          "Sal fina y pimienta negra recién molida, a gusto"
+        ]
+      },
+      {
+        "name": "Cocción a la Sartén",
+        "ingredients": [
+          "15 g de manteca para dorar"
+        ]
+      }
+    ],
+    "ingredients": [
+      "90 g de harina común (0000)",
+      "55 ml de leche tibia",
+      "1 cucharada de aceite neutro",
+      "1/2 cucharadita de sal fina",
+      "1 papa grande (aprox. 200 g), hervida y pisada en caliente",
+      "2 cucharadas colmadas de queso crema",
+      "120 g de queso mozzarella o queso en hebras para fundir",
+      "Sal fina y pimienta negra recién molida, a gusto",
+      "15 g de manteca para dorar"
+    ],
+    "step_groups": [
+      {
+        "name": "Masa",
+        "steps": [
+          "En un bol integrá la harina con la sal, volcá la leche tibia junto con el aceite y mezclá con espátula hasta formar un bollo tierno.",
+          "Amasá sobre la mesada durante 3 a 4 minutos hasta obtener una masa lisa y suave. Envolvela o tapala y dejala reposar 15 minutos mientras preparás el relleno."
+        ]
+      },
+      {
+        "name": "Relleno",
+        "steps": [
+          "Pelá y herví la papa en cubos hasta que esté bien tierna. Escurrila y pisala en caliente hasta lograr un puré sin grumos.",
+          "Sumá las dos cucharadas de queso crema, condimentá con sal y pimienta negra recién molida, e integrá todo con espátula hasta que quede sedoso y untuoso."
+        ]
+      },
+      {
+        "name": "Armado y Cocción",
+        "steps": [
+          "Espolvoreá la mesada con apenas de harina y estirá la masa con palote formando un disco circular de unos 22 a 24 cm de diámetro.",
+          "Colocá en el centro una base generosa de mozzarella o queso en hebras, disponé por encima el puré de papas tibio y coroná con otra capa abundante de queso.",
+          "Llevá los bordes de la masa hacia el centro como haciendo pliegues o un repulgue envolvente tipo bolsita, pellizcá bien en el centro para sellar y asegurate de que no queden orificios.",
+          "Dalo vuelta dejando el cierre hacia abajo y aplanalo suavemente con las manos o el palote hasta darle formato de torta redonda uniforme.",
+          "Calentá una sartén a fuego bajo con la mitad de la manteca, colocá el pan, tapá y cociná durante 4 a 5 minutos hasta que la base esté dorada y crujiente.",
+          "Pincelá la superficie con el resto de la manteca, dalo vuelta con cuidado y dorá del otro lado destapado por 3 a 4 minutos más hasta que el queso interior esté completamente fundido y elástico."
+        ]
+      }
+    ],
+    "steps": [
+      "En un bol integrá la harina con la sal, volcá la leche tibia junto con el aceite y mezclá con espátula hasta formar un bollo tierno.",
+      "Amasá sobre la mesada durante 3 a 4 minutos hasta obtener una masa lisa y suave. Envolvela o tapala y dejala reposar 15 minutos mientras preparás el relleno.",
+      "Pelá y herví la papa en cubos hasta que esté bien tierna. Escurrila y pisala en caliente hasta lograr un puré sin grumos.",
+      "Sumá las dos cucharadas de queso crema, condimentá con sal y pimienta negra recién molida, e integrá todo con espátula hasta que quede sedoso y untuoso.",
+      "Espolvoreá la mesada con apenas de harina y estirá la masa con palote formando un disco circular de unos 22 a 24 cm de diámetro.",
+      "Colocá en el centro una base generosa de mozzarella o queso en hebras, disponé por encima el puré de papas tibio y coroná con otra capa abundante de queso.",
+      "Llevá los bordes de la masa hacia el centro como haciendo pliegues o un repulgue envolvente tipo bolsita, pellizcá bien en el centro para sellar y asegurate de que no queden orificios.",
+      "Dalo vuelta dejando el cierre hacia abajo y aplanalo suavemente con las manos o el palote hasta darle formato de torta redonda uniforme.",
+      "Calentá una sartén a fuego bajo con la mitad de la manteca, colocá el pan, tapá y cociná durante 4 a 5 minutos hasta que la base esté dorada y crujiente.",
+      "Pincelá la superficie con el resto de la manteca, dalo vuelta con cuidado y dorá del otro lado destapado por 3 a 4 minutos más hasta que el queso interior esté completamente fundido y elástico."
+    ]
   }
 ]
