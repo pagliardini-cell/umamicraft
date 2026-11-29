@@ -9132,5 +9132,45 @@
       "1 tablespoon of neutral oil",
       "1/2 teaspoon fine salt"
     ]
+  },
+  "918": {
+    "title_en": "Thousand Island Sauce (United States)",
+    "hook_en": "Born at the beginning of the 20th century in the Thousand Islands region, on the river border between New York and Canada, this dressing gained worldwide notoriety from...",
+    "ingredients_en": [
+      "2 tablespoons mayonnaise",
+      "1 tablespoon ketchup",
+      "1 teaspoon classic mustard",
+      "1 teaspoon vinegar or pickle juice"
+    ]
+  },
+  "919": {
+    "title_en": "Shack Sauce (United States)",
+    "hook_en": "Created in 2004 by chef Danny Meyer in a modest hot dog cart in Madison Square Park, Manhattan, this sauce became the iconic emblem...",
+    "ingredients_en": [
+      "1/2 cup mayonnaise",
+      "1 tablespoon Dijon mustard",
+      "3/4 teaspoon ketchup",
+      "1/4 teaspoon pickle juice"
+    ]
+  },
+  "920": {
+    "title_en": "Stacker Sauce (United States)",
+    "hook_en": "Popularized in 2006 as the heart of Burger King's line of stacked burgers, Stacker Sauce redefined fast-casual dips with its distinctive...",
+    "ingredients_en": [
+      "1 cup mayonnaise",
+      "2 tablespoons of ketchup",
+      "2 tablespoons sweet pickle relish (chopped sweet and sour pickles)",
+      "1/2 tablespoon fresh lemon juice"
+    ]
+  },
+  "921": {
+    "title_en": "Sauce Spread (United States)",
+    "hook_en": "Born in Baldwin Park, California, in 1948 along with the founding of the first In-N-Out Burger by Harry and Esther Snyder, this 'secret spread' is the sacred pillar...",
+    "ingredients_en": [
+      "2 tablespoons mayonnaise",
+      "1 tablespoon ketchup",
+      "1 tablespoon sweet pickle relish",
+      "1 teaspoon apple cider vinegar"
+    ]
   }
 }
