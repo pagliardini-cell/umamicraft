@@ -99044,7 +99044,7 @@
     ],
     "story": "Originario de la costa de Nueva Inglaterra a finales de la década de 1920, el lobster roll nació como plato de taberna costera en Perry's de Milford, Connecticut, para expandirse rápidamente por todo el litoral de Maine y Massachusetts. Concebido para celebrar la abundancia de la langosta atlántica recién extraída de las trampas marinas, el sándwich se transformó en el estandarte gastronómico veraniego del noreste estadounidense. En casa lo preparo cuando busco recrear ese contraste sublime entre el bocado marino fresco y el pan dorado en manteca.",
     "ingredients": [
-      "600 g de carne de langosta cocida (colas, pinzas y nudillos cortados en trozos grandes)",
+      "600 g de carne de langosta cocida (o kanikama de buena calidad / langostinos como alternativa accesible)",
       "4 panes de pancho estilo Nueva Inglaterra (panes brioche de apertura superior 'top-split')",
       "4 cucharadas soperas de manteca clarificada",
       "3 cucharadas soperas de mayonesa suave",
@@ -99058,7 +99058,7 @@
       {
         "name": "Relleno Marino de Langosta",
         "items": [
-          "600 g de carne de langosta cocida (colas, pinzas y nudillos cortados en trozos grandes)",
+          "600 g de carne de langosta cocida (o kanikama de buena calidad / langostinos como alternativa accesible)",
           "3 cucharadas soperas de mayonesa suave",
           "1 vara de apio tierno cortada en cubitos milimétricos (brunoise finísima)",
           "1 cucharada sopera de jugo fresco de limón",
@@ -99103,7 +99103,7 @@
         ]
       }
     ],
-    "notes": "Mi secreto: El contraste térmico es la ley fundamental de este sándwich: el pan debe estar crujiente y caliente por la manteca fundente, mientras que la langosta debe entrar a la mesa fresca y jugosa. Cortar la carne en trozos grandes preserva la tensión de sus fibras marinas sin desmigarse.",
+    "notes": "Mi secreto: El contraste térmico es la ley fundamental de este sándwich: el pan debe estar crujiente y caliente por la manteca fundente, mientras que el relleno entra fresco y jugoso. Si no conseguís langosta fresca, podés preparar una versión económica y deliciosa usando kanikama de buena calidad cortado en trozos gruesos (o colas de langostinos cocidas); al mezclar el kanikama con la mayonesa, el apio crocante y la ciboulette fresca con unas gotas de limón, la fibra del surimi absorbe la emulsión y emula con gran fidelidad la dulzura y textura marina del clásico de Nueva Inglaterra.",
     "tags": [
       "Sándwiches",
       "Estados Unidos",
@@ -99122,7 +99122,7 @@
     "original_title": "Shrimp Po' Boy (Estados Unidos)",
     "country": "Estados Unidos",
     "category": "Sándwiches",
-    "image": "https://lh3.googleusercontent.com/-jA41EuUZ0vI/aw1glIc4FZI/AAAAAAAQEWo/3vKvz5Nb0JILO7Sutd5VdxFLHTI47IB9wCNcBGAsYHQ/s1600/shrimp_poboy.jpg",
+    "image": "https://lh3.googleusercontent.com/-3xUMBciAHlU/aw11s0Bbp6I/AAAAAAAQEYQ/m9FXTczm5040RDYMR4V9gDyXSge2pARLACNcBGAsYHQ/s1600/shrimp_poboy.jpg",
     "prep_time": "20 min",
     "cook_time": "10 min",
     "rest_time": "",
@@ -99217,7 +99217,7 @@
     "original_title": "Muffuletta (Estados Unidos)",
     "country": "Estados Unidos",
     "category": "Sándwiches",
-    "image": "https://lh3.googleusercontent.com/-blYOqJnueIw/aw1gmamc-LI/AAAAAAAQEWw/CTBGeD9AFoYzgEShsjBm97b9XhVfgtjUACNcBGAsYHQ/s1600/muffuletta.jpg",
+    "image": "https://lh3.googleusercontent.com/-jTd55Zycf20/aw11A0tjlpI/AAAAAAAQEYE/1vrzy-Kn4Vc5mEGjT8mT3L8-4tp9sUmwACNcBGAsYHQ/s1600/muffuletta.jpg",
     "prep_time": "30 min",
     "cook_time": "0 min",
     "rest_time": "1 hora (prensado)",
