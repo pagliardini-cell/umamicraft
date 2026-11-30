@@ -97408,7 +97408,7 @@
       "Bodegón Porteño",
       "Clásico Argentino"
     ],
-    "image": "https://lh3.googleusercontent.com/-6qVUOnqUFI4/aw0OFSE9AYI/AAAAAAAQEVU/VpMjQB5DamkUzIIK6qDaN6EKH1mAzShcwCNcBGAsYHQ/s1600/salsa_golf.jpg",
+    "image": "https://lh3.googleusercontent.com/-SBsIlBOJJFQ/aw1cUz6BakI/AAAAAAAQEWM/IA4efeG6GjI4o9XC4wNF5GGAPPHTE8IiACNcBGAsYHQ/s1600/salsa_golf.jpg",
     "story": "Nacida en la década de 1920 en el restaurante del Golf Club de Mar del Plata de la mano del ilustre científico argentino Luis Federico Leloir —quien años más tarde recibiría el Premio Nobel de Química—, la salsa golf surgió de la curiosidad de experimentar con condimentos de mesa para acompañar langostinos fríos. Su tono rosado pastel y su armonía entre la untuosidad de la mayonesa y el dulzor ácido del tomate la convirtieron en el icono definitivo de los copetines y bodegones porteños. En mi cocina es el aderezo fetiche para servir un clásico cóctel de camarones o huevos rellenos.",
     "ingredient_groups": [
       {
@@ -98566,7 +98566,7 @@
     "diet_badges": [
       "Sin Gluten"
     ],
-    "image": "https://lh3.googleusercontent.com/-kpiBDuI0Y1A/awzNmWt8LYI/AAAAAAAQEVI/6bQ9GT4mRnEnVzLWEabhMW3lXPIkhnX6ACNcBGAsYHQ/s1600/coctel_de_langostinos_argentina.jpg",
+    "image": "https://lh3.googleusercontent.com/-HEnGsf3-rAY/aw1cT1rZTiI/AAAAAAAQEWE/rkQy3rH0CyQTaSHEqh2DWLF3qNgXJWueACNcBGAsYHQ/s1600/coctel_de_camarones.jpg",
     "story": "Consagrado como la entrada fría por excelencia de la época dorada de los bodegones porteños y las grandes celebraciones argentinas, el cóctel de mariscos alcanzó estatus de mito gastronómico nacional tras la invención de la salsa golf en la década de 1920 por el médico y futuro Premio Nobel Luis Federico Leloir en el Golf Club de Mar del Plata. Al combinar los camarones o langostinos frescos del Atlántico Sur con esa emulsión rosada untuosa de mayonesa, tomate y un toque espirituoso, el plato se convirtió en el emblema indiscutido de las mesas de gala, banquetes y cenas de fin de año en todo el país.",
     "ingredient_groups": [
       {
@@ -98661,5 +98661,969 @@
       "Acomodá los camarones más vistosos en la superficie, coroná con un arito de chile rojo fresco y encajá una rodaja fina de lima en el borde de cada copa. Serví bien frío."
     ],
     "notes": "Mi secreto para el cóctel de camarones: el punto de cocción del marisco no admite distracciones. Dos minutos exactos en agua hirviendo aromática y pasaje directo al baño de agua helada garantizan una mordida tierna que cruje suavemente sin volverse jamás gomosa. En la salsa golf, el chorrito de coñac o whisky es el verdadero secreto de restaurante que eleva el aderezo de una mezcla infantil de aderezos a una emulsión sofisticada y equilibrada."
+  },
+  {
+    "id": 926,
+    "title": "Ebi Katsu Burger (Japón)",
+    "country": "Japón",
+    "category": "Hamburguesas",
+    "tags": [
+      "Japón",
+      "Ebi Katsu",
+      "Hamburguesa",
+      "Langostinos",
+      "Camarones",
+      "Panko",
+      "Salsa Tártara",
+      "Comida Callejera"
+    ],
+    "prep_time": "25 min",
+    "cook_time": "10 min",
+    "temperature": "Fritura a 175°C",
+    "servings": "2 hamburguesas",
+    "calories": "560 kcal aprox. por unidad",
+    "diet_badges": [
+      "Pescetariano"
+    ],
+    "image": "https://lh3.googleusercontent.com/-uR8UNAajMt8/aw1aF-TpeOI/AAAAAAAQEVg/l5KeYX50HDINvzGOC25o92Q5aKey3fkoACNcBGAsYHQ/s1600/ebi_katsu_burger.jpg",
+    "story": "Nacida en Tokio en 1977 de la mano de la cadena Lotteria y consolidada como un fenómeno cultural en todo Japón gracias a MOS Burger y los menús de temporada nipones, la Ebi Katsu Burger es la máxima expresión del cruce entre el tradicional katsu (fritura rebozada en panko) y el sándwich occidental. Su desarrollo revolucionó la comida rápida asiática al reemplazar los medallones cárnicos por una masa elástica y jugosa elaborada íntegramente con langostinos frescos, combinada con el crujido del panko y el toque fresco de la salsa tártara agridulce.",
+    "ingredient_groups": [
+      {
+        "name": "Medallón crocante de langostinos (Ebi Patty)",
+        "ingredients": [
+          "400 g de langostinos crudos limpios y desvenados",
+          "1 clara de huevo (para amalgamar y dar elasticidad)",
+          "1 cucharadita de fécula de maíz (maicena)",
+          "1 cucharadita de sake o vino blanco seco",
+          "1/2 cucharadita de aceite de sésamo tostado",
+          "1/2 cucharadita de sal fina y pizca de pimienta blanca",
+          "1 taza de panko japonés auténtico (escamas de pan rallado)",
+          "1/2 taza de harina de trigo 0000",
+          "1 huevo batido (para el rebozado)",
+          "Abundante aceite neutro para freír"
+        ]
+      },
+      {
+        "name": "Salsa tártara japonesa y aderezos",
+        "ingredients": [
+          "4 cucharadas de mayonesa japonesa (Kewpie o casera)",
+          "1 huevo duro finamente picado",
+          "1 cucharada de pepinillos en vinagre finamente picados",
+          "1/2 cucharadita de mostaza Dijon",
+          "1 cucharadita de jugo de limón",
+          "1 cucharada de salsa tonkatsu (para el fondo del pan)"
+        ]
+      },
+      {
+        "name": "Armado y panes",
+        "ingredients": [
+          "2 panes brioche de hamburguesa con sésamo",
+          "1 taza de lechuga iceberg cortada en juliana ultra fina",
+          "20 g de manteca para dorar los panes"
+        ]
+      }
+    ],
+    "ingredients": [
+      "400 g de langostinos crudos limpios y desvenados",
+      "1 clara de huevo",
+      "1 cucharadita de fécula de maíz",
+      "1 cucharadita de sake o vino blanco seco",
+      "1/2 cucharadita de aceite de sésamo",
+      "1/2 cucharadita de sal fina y pimienta blanca",
+      "1 taza de panko japonés auténtico",
+      "1/2 taza de harina de trigo 0000",
+      "1 huevo batido",
+      "Aceite neutro para freír",
+      "4 cucharadas de mayonesa japonesa Kewpie",
+      "1 huevo duro finamente picado",
+      "1 cucharada de pepinillos en vinagre picados",
+      "1/2 cucharadita de mostaza Dijon",
+      "1 cucharadita de jugo de limón",
+      "1 cucharada de salsa tonkatsu",
+      "2 panes brioche de hamburguesa",
+      "1 taza de lechuga iceberg en juliana fina",
+      "20 g de manteca para dorar"
+    ],
+    "step_groups": [
+      {
+        "name": "Elaboración del medallón de langostinos",
+        "steps": [
+          "Secá muy bien los langostinos con papel absorbente. Separá un tercio y cortalos a cuchillo en trozos de 1 cm para mantener textura y mordida entera.",
+          "Colocá los dos tercios restantes en procesadora junto con la clara de huevo, la fécula de maíz, el sake, el aceite de sésamo, la sal y la pimienta blanca. Procesá hasta obtener una pasta fina, pegajosa y elástica (surimi base).",
+          "Uní en un cuenco la pasta procesada con los trozos enteros de langostino. Dividí en 2 porciones y moldeá 2 medallones de aprox. 2 cm de grosor.",
+          "Pasá cada medallón por harina sacudiendo el exceso, luego por huevo batido y finalmente cubrí con abundante panko, presionando suavemente para que las escamas se adhieran por completo. Llevá al frío 15 minutos."
+        ]
+      },
+      {
+        "name": "Fritura crocante y salsa tártara",
+        "steps": [
+          "Prepará la salsa tártara mezclando en un bol la mayonesa Kewpie con el huevo duro picado, los pepinillos, la mostaza y el limón. Reservá.",
+          "Calentá abundante aceite neutro en una cacerola o sartén honda a 175°C.",
+          "Freí los medallones durante 4 a 5 minutos, dándolos vuelta a mitad de cocción, hasta que el panko adquiera un tono dorado uniforme y los langostinos estén perfectamente cocidos pero jugosos. Escurrí sobre rejilla metálica."
+        ]
+      },
+      {
+        "name": "Montaje y servicio",
+        "steps": [
+          "Cortá los panes brioche al medio y doralos en una sartén con manteca fundida hasta que la miga esté tostada y tibia.",
+          "Untá la base del pan con media cucharada de salsa tonkatsu y acomodá un colchón abundante de lechuga iceberg en juliana bien fresca.",
+          "Apoyá el medallón crujiente de Ebi Katsu caliente sobre la lechuga.",
+          "Coroná con dos cucharadas generosas de salsa tártara japonesa y tapá con la corona del pan. Serví de inmediato mientras cruje al primer bocado."
+        ]
+      }
+    ],
+    "steps": [
+      "Secá muy bien los langostinos con papel absorbente. Separá un tercio y cortalos a cuchillo en trozos de 1 cm para mantener textura y mordida entera.",
+      "Colocá los dos tercios restantes en procesadora junto con la clara de huevo, la fécula de maíz, el sake, el aceite de sésamo, la sal y la pimienta blanca. Procesá hasta obtener una pasta fina, pegajosa y elástica (surimi base).",
+      "Uní en un cuenco la pasta procesada con los trozos enteros de langostino. Dividí en 2 porciones y moldeá 2 medallones de aprox. 2 cm de grosor.",
+      "Pasá cada medallón por harina sacudiendo el exceso, luego por huevo batido y finalmente cubrí con abundante panko, presionando suavemente para que las escamas se adhieran por completo. Llevá al frío 15 minutos.",
+      "Prepará la salsa tártara mezclando en un bol la mayonesa Kewpie con el huevo duro picado, los pepinillos, la mostaza y el limón. Reservá.",
+      "Calentá abundante aceite neutro en una cacerola o sartén honda a 175°C.",
+      "Freí los medallones durante 4 a 5 minutos, dándolos vuelta a mitad de cocción, hasta que el panko adquiera un tono dorado uniforme y los langostinos estén perfectamente cocidos pero jugosos. Escurrí sobre rejilla metálica.",
+      "Cortá los panes brioche al medio y doralos en una sartén con manteca fundida hasta que la miga esté tostada y tibia.",
+      "Untá la base del pan con media cucharada de salsa tonkatsu y acomodá un colchón abundante de lechuga iceberg en juliana bien fresca.",
+      "Apoyá el medallón crujiente de Ebi Katsu caliente sobre la lechuga.",
+      "Coroná con dos cucharadas generosas de salsa tártara japonesa y tapá con la corona del pan. Serví de inmediato mientras cruje al primer bocado."
+    ],
+    "notes": "Mi secreto para la Ebi Burger: el error habitual al hacer hamburguesas de mariscos es procesar todos los langostinos hasta dejarlos como puré líquido; queda una masa gomosa sin gracia. La técnica japonesa divide la proteína en dos partes: dos tercios se procesan con clara y almidón para crear la emulsión que sostiene la estructura, y el tercio restante se corta a cuchillo en trozos grandes. Al morder, sentís el crujido explosivo del panko y el estallido carnoso del langostino entero en su punto justo de cocción."
+  },
+  {
+    "id": 927,
+    "title": "Surf and Turf Burger (Estados Unidos)",
+    "country": "Estados Unidos",
+    "category": "Hamburguesas",
+    "tags": [
+      "Estados Unidos",
+      "Surf and Turf",
+      "Hamburguesa",
+      "Carne Vacuna",
+      "Langostinos",
+      "Mar y Tierra",
+      "Parrilla",
+      "Queso",
+      "Bodegón"
+    ],
+    "prep_time": "20 min",
+    "cook_time": "12 min",
+    "temperature": "Plancha o fuego fuerte",
+    "servings": "2 hamburguesas completas",
+    "calories": "780 kcal aprox. por hamburguesa",
+    "diet_badges": [],
+    "image": "https://lh3.googleusercontent.com/-nficbH9hwCs/aw1aHNhq9CI/AAAAAAAQEVo/dU5sQQm9RagOZtPudm-7_f53km8_cllcACNcBGAsYHQ/s1600/surf_and_turf_burger.jpg",
+    "story": "El concepto 'Surf and Turf' (la conjunción en un mismo plato de carne roja y mariscos nobles) surgió en los steakhouses de la costa atlántica y los casinos de Las Vegas a finales de los años 60 como la encarnación del lujo y la opulencia gastronómica estadounidense. Su adaptación al formato hamburguesa en las brasseries contemporáneas transformó un plato de banquete en un clásico de culto callejero, ensamblando la potencia y jugosidad de un corte de res madurado con la textura marina y dulce de los langostinos salteados a la manteca de ajo.",
+    "ingredient_groups": [
+      {
+        "name": "Medallón de carne de res (Turf)",
+        "ingredients": [
+          "360 g de carne picada de res de blend parrillero (50% roast beef, 30% tapa de asado, 20% grasa de pella)",
+          "Sal entrefina y pimienta negra recién molida",
+          "4 fetas gruesas de queso Fontina, Gouda o Provolone hilado suave"
+        ]
+      },
+      {
+        "name": "Salteado de langostinos a la manteca de ajo (Surf)",
+        "ingredients": [
+          "200 g de langostinos limpios desvenados (unos 8 a 10 langostinos medianos)",
+          "30 g de manteca sin sal",
+          "2 dientes de ajo finamente laminados",
+          "1 cucharada de vino blanco seco",
+          "1 cucharada de perejil fresco picado",
+          "Pizca de sal marina y ají molido suave"
+        ]
+      },
+      {
+        "name": "Panes y salsa de ensamble",
+        "ingredients": [
+          "2 panes de papa o brioche para hamburguesa",
+          "3 cucharadas de salsa tártara o alioli de limón suave",
+          "Hojas de rúcula fresca o lechuga mantecosa",
+          "4 tiras de panceta ahumada crujiente"
+        ]
+      }
+    ],
+    "ingredients": [
+      "360 g de carne picada de blend parrillero",
+      "Sal entrefina y pimienta negra recién molida",
+      "4 fetas de queso Fontina o Gouda suave",
+      "200 g de langostinos limpios desvenados",
+      "30 g de manteca sin sal",
+      "2 dientes de ajo laminados",
+      "1 cucharada de vino blanco seco",
+      "1 cucharada de perejil fresco picado",
+      "Pizca de sal y ají molido",
+      "2 panes de papa o brioche",
+      "3 cucharadas de alioli de limón o salsa tártara",
+      "Hojas de rúcula fresca",
+      "4 tiras de panceta ahumada crujiente"
+    ],
+    "step_groups": [
+      {
+        "name": "Cocción de los medallones cárnicos",
+        "steps": [
+          "Dividí la carne picada en 2 bollos de 180 g y aplastalos formando medallones de 11 cm de diámetro, dejando el centro ligeramente hundido.",
+          "Calentá una plancha de hierro fundido a fuego máximo. Dorá las tiras de panceta hasta que queden crocantes; retirá sobre papel absorbente.",
+          "Colocá los medallones de carne sobre la plancha bien caliente humeante. Salpimentá generosamente y cociná 3 a 4 minutos sin mover para desarrollar costra Maillard dorada.",
+          "Dalo vuelta, cubrí cada medallón con 2 fetas de queso, tapá con una campana o tapa metálica con unas gotas de agua para generar vapor y fundir el queso por completo."
+        ]
+      },
+      {
+        "name": "Salteado rápido de langostinos",
+        "steps": [
+          "En una sartén contigua a fuego medio-fuerte, fundí la manteca y dorá los ajos laminados durante 30 segundos sin que se quemen.",
+          "Subí el fuego, sumá los langostinos secos y saltealos 1 minuto y medio hasta que tomen color rosado vivo.",
+          "Desglasá con la cucharada de vino blanco, dejá evaporar 30 segundos, condimentá con sal, pimienta y espolvoreá con el perejil fresco. Retirá del calor para que no se resequen."
+        ]
+      },
+      {
+        "name": "Armado del coloso Mar y Tierra",
+        "steps": [
+          "Tostá las caras internas de los panes en la plancha con la grasa residual de la panceta.",
+          "Untá la base del pan con el alioli de limón y acomodá un puñado de rúcula fresca.",
+          "Apoyá el medallón de carne con su queso fundido hirviendo y sumá las tiras de panceta crocante.",
+          "Coroná la carne montando 4 a 5 langostinos a la manteca de ajo sobre el queso, bañando con los jugos de la sartén.",
+          "Cubrí con la tapa del pan y serví de inmediato. Jugosa, potente y con el balance perfecto entre tierra y mar."
+        ]
+      }
+    ],
+    "steps": [
+      "Dividí la carne picada en 2 bollos de 180 g y aplastalos formando medallones de 11 cm de diámetro, dejando el centro ligeramente hundido.",
+      "Calentá una plancha de hierro fundido a fuego máximo. Dorá las tiras de panceta hasta que queden crocantes; retirá sobre papel absorbente.",
+      "Colocá los medallones de carne sobre la plancha bien caliente humeante. Salpimentá generosamente y cociná 3 a 4 minutos sin mover para desarrollar costra Maillard dorada.",
+      "Dalo vuelta, cubrí cada medallón con 2 fetas de queso, tapá con una campana o tapa metálica con unas gotas de agua para generar vapor y fundir el queso por completo.",
+      "En una sartén contigua a fuego medio-fuerte, fundí la manteca y dorá los ajos laminados durante 30 segundos sin que se quemen.",
+      "Subí el fuego, sumá los langostinos secos y saltealos 1 minuto y medio hasta que tomen color rosado vivo.",
+      "Desglasá con la cucharada de vino blanco, dejá evaporar 30 segundos, condimentá con sal, pimienta y espolvoreá con el perejil fresco. Retirá del calor para que no se resequen.",
+      "Tostá las caras internas de los panes en la plancha con la grasa residual de la panceta.",
+      "Untá la base del pan con el alioli de limón y acomodá un puñado de rúcula fresca.",
+      "Apoyá el medallón de carne con su queso fundido hirviendo y sumá las tiras de panceta crocante.",
+      "Coroná la carne montando 4 a 5 langostinos a la manteca de ajo sobre el queso, bañando con los jugos de la sartén.",
+      "Cubrí con la tapa del pan y serví de inmediato. Jugosa, potente y con el balance perfecto entre tierra y mar."
+    ],
+    "notes": "Mi secreto para la Surf and Turf Burger: el queso fundido sobre la carne no es solo un ingrediente más, actúa como 'cemento térmico' que sostiene los langostinos para que no resbalen al dar el primer mordisco. Cociná los langostinos en el último minuto mientras el queso se derrite; si los sobrecocinás pierden su dulzura natural y quedan duros. El contraste entre la costra salada de la carne vacuna y la untuosidad dulce del marisco bañado en manteca de ajo es inigualable."
+  },
+  {
+    "id": 928,
+    "title": "Cajun Shrimp Burger (Estados Unidos)",
+    "country": "Estados Unidos",
+    "category": "Hamburguesas",
+    "tags": [
+      "Estados Unidos",
+      "Cajun",
+      "Shrimp Burger",
+      "Hamburguesa",
+      "Langostinos",
+      "Camarones",
+      "Luisiana",
+      "Nueva Orleans",
+      "Remoulade",
+      "Plancha"
+    ],
+    "prep_time": "20 min",
+    "cook_time": "8 min",
+    "temperature": "Plancha de hierro a fuego medio-alto",
+    "servings": "2 hamburguesas",
+    "calories": "590 kcal aprox. por unidad",
+    "diet_badges": [
+      "Pescetariano"
+    ],
+    "image": "https://lh3.googleusercontent.com/-Ifj9PsAyjQw/aw1aIT_cwjI/AAAAAAAQEVw/zuhlG9TImKwapcgICwZBJSMZcEFwT1QywCNcBGAsYHQ/s1600/cajun_shrimp_burger.jpg",
+    "story": "Surgida en las tabernas costeras del bayou de Luisiana y las orillas del Golfo de México, esta hamburguesa traslada el espíritu y el sazón especiado del clásico sándwich Po' Boy de Nueva Orleans al formato de medallón gourmet a la plancha. La tradición culinaria cajún, célebre por su combinación de influencias francesas, africanas y nativas americanas, brilla en este bocado gracias a la audaz mezcla de pimentón ahumado, hierbas del pantano y la obligatoria salsa remoulade criolla con rábano picante y mostaza en grano.",
+    "ingredient_groups": [
+      {
+        "name": "Medallón especiado de camarones (Cajun Patty)",
+        "ingredients": [
+          "450 g de camarones o langostinos crudos limpios",
+          "1 tallo de apio finamente picado en brunoise",
+          "2 cebollas de verdeo (parte verde y blanca) picadas fino",
+          "1 diente de ajo rallado",
+          "1 cucharada colmada de condimento cajún tradicional (pimentón ahumado, ajo en polvo, orégano, tomillo, pimienta negra y pizca de cayena)",
+          "1 huevo entero batido",
+          "1/3 taza de miga de pan o panko fino (para absorber humedad)",
+          "1 cucharadita de jugo de limón y pizca de sal marina",
+          "2 cucharadas de manteca con unas gotas de aceite (para la plancha)"
+        ]
+      },
+      {
+        "name": "Salsa Remoulade criolla de Luisiana",
+        "ingredients": [
+          "4 cucharadas de mayonesa",
+          "1 cucharada de mostaza de grano entero (tipo Dijon antigua)",
+          "1 cucharadita de rábano picante rallado (horseradish)",
+          "1 cucharadita de pimentón dulce ahumado",
+          "1 cucharadita de alcaparras picadas",
+          "Unas gotas de salsa picante Tabasco"
+        ]
+      },
+      {
+        "name": "Guarnición y pan",
+        "ingredients": [
+          "2 panes de hamburguesa estilo brioche o pan de papa tostados",
+          "Hojas de lechuga mantecosa fresca",
+          "4 rodajas finas de tomate maduro",
+          "Pepinillos agridulces en rodajas"
+        ]
+      }
+    ],
+    "ingredients": [
+      "450 g de camarones crudos limpios",
+      "1 tallo de apio picado fino",
+      "2 cebollas de verdeo picadas",
+      "1 diente de ajo rallado",
+      "1 cucharada de condimento cajún",
+      "1 huevo entero batido",
+      "1/3 taza de panko fino o miga de pan",
+      "1 cucharadita de jugo de limón y sal marina",
+      "2 cucharadas de manteca para plancha",
+      "4 cucharadas de mayonesa",
+      "1 cucharada de mostaza de grano entero",
+      "1 cucharadita de rábano picante",
+      "1 cucharadita de pimentón dulce ahumado",
+      "1 cucharadita de alcaparras picadas",
+      "Gotas de salsa Tabasco",
+      "2 panes de hamburguesa tostados",
+      "Lechuga mantecosa, rodajas de tomate y pepinillos"
+    ],
+    "step_groups": [
+      {
+        "name": "Preparación de la masa cajún",
+        "steps": [
+          "Picá la mitad de los camarones en trozos medianos y procesá la otra mitad brevemente hasta obtener una pasta aglutinante.",
+          "Uní en un bol los camarones picados y procesados con el apio, el verdeo, el ajo, el condimento cajún, el jugo de limón y la sal.",
+          "Agregá el huevo batido y el panko fino. Amasá suavemente con espátula hasta formar una masa maleable y húmeda. Moldeá 2 medallones gruesos y llevalos al freezer 15 minutos para que tomen firmeza."
+        ]
+      },
+      {
+        "name": "Cocción dorada a la plancha",
+        "steps": [
+          "Mezclá en un cuenco todos los ingredientes de la salsa remoulade criolla (mayonesa, mostaza de grano, rábano picante, pimentón, alcaparras y tabasco). Dejá reposar en heladera.",
+          "Calentá una plancha o sartén de hierro a fuego medio-fuerte con la manteca y gotas de aceite.",
+          "Apoyá los medallones con cuidado y cocinalos durante 3 a 4 minutos por lado, presionando apenas al inicio, hasta que se forme una costra profundamente caramelizada y rojiza sin resecar el centro."
+        ]
+      },
+      {
+        "name": "Armado estilo Nueva Orleans",
+        "steps": [
+          "Untá generosamente ambas tapas del pan tostado con la salsa remoulade.",
+          "Disponé sobre la base los pepinillos agridulces, las rodajas de tomate y las hojas de lechuga.",
+          "Colocá encima el medallón cajún caliente desbordante de especias, sumá una cucharada extra de remoulade y cerrá con la corona de pan. Serví bien caliente con papas rústicas."
+        ]
+      }
+    ],
+    "steps": [
+      "Picá la mitad de los camarones en trozos medianos y procesá la otra mitad brevemente hasta obtener una pasta aglutinante.",
+      "Uní en un bol los camarones picados y procesados con el apio, el verdeo, el ajo, el condimento cajún, el jugo de limón y la sal.",
+      "Agregá el huevo batido y el panko fino. Amasá suavemente con espátula hasta formar una masa maleable y húmeda. Moldeá 2 medallones gruesos y llevalos al freezer 15 minutos para que tomen firmeza.",
+      "Mezclá en un cuenco todos los ingredientes de la salsa remoulade criolla (mayonesa, mostaza de grano, rábano picante, pimentón, alcaparras y tabasco). Dejá reposar en heladera.",
+      "Calentá una plancha o sartén de hierro a fuego medio-fuerte con la manteca y gotas de aceite.",
+      "Apoyá los medallones con cuidado y cocinalos durante 3 a 4 minutos por lado, presionando apenas al inicio, hasta que se forme una costra profundamente caramelizada y rojiza sin resecar el centro.",
+      "Untá generosamente ambas tapas del pan tostado con la salsa remoulade.",
+      "Disponé sobre la base los pepinillos agridulces, las rodajas de tomate y las hojas de lechuga.",
+      "Colocá encima el medallón cajún caliente desbordante de especias, sumá una cucharada extra de remoulade y cerrá con la corona de pan. Serví bien caliente con papas rústicas."
+    ],
+    "notes": "Mi secreto para la Cajun Shrimp Burger: la 'Santísima Trinidad' de la cocina cajún (cebolla, apio y pimiento o verdeo) debe cortarse en brunoise microscópica; así aporta aroma, frescura y crocancia sin desarmar el medallón en la plancha de hierro. El golpe de freezer de 15 minutos antes de cocinar es fundamental: al estar fría la manteca y la proteína de marisco, el medallón no se desarma al tocar el hierro caliente y desarrolla esa costra ahumada tan característica del sur de Estados Unidos."
+  },
+  {
+    "id": 929,
+    "title": "Lobster Roll (Estados Unidos)",
+    "original_title": "Lobster Roll (Estados Unidos)",
+    "country": "Estados Unidos",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-KcSCbu9Sk-Y/aw1gkIdpSNI/AAAAAAAQEWg/OYoBlgDB220grnGzgQEocvoOwJ3eKfyVACNcBGAsYHQ/s1600/lobster_roll.jpg",
+    "prep_time": "15 min",
+    "cook_time": "10 min",
+    "rest_time": "",
+    "servings": "4 porciones",
+    "calories": "460 kcal aprox. por porción",
+    "diet_badges": [
+      "Pescetariano"
+    ],
+    "story": "Originario de la costa de Nueva Inglaterra a finales de la década de 1920, el lobster roll nació como plato de taberna costera en Perry's de Milford, Connecticut, para expandirse rápidamente por todo el litoral de Maine y Massachusetts. Concebido para celebrar la abundancia de la langosta atlántica recién extraída de las trampas marinas, el sándwich se transformó en el estandarte gastronómico veraniego del noreste estadounidense. En casa lo preparo cuando busco recrear ese contraste sublime entre el bocado marino fresco y el pan dorado en manteca.",
+    "ingredients": [
+      "600 g de carne de langosta cocida (colas, pinzas y nudillos cortados en trozos grandes)",
+      "4 panes de pancho estilo Nueva Inglaterra (panes brioche de apertura superior 'top-split')",
+      "4 cucharadas soperas de manteca clarificada",
+      "3 cucharadas soperas de mayonesa suave",
+      "1 vara de apio tierno cortada en cubitos milimétricos (brunoise finísima)",
+      "1 cucharada sopera de jugo fresco de limón",
+      "2 cucharadas soperas de ciboulette fresca finamente picada",
+      "Pizca de sal marina fina y pimienta blanca recién molida",
+      "Páprika dulce o especias Old Bay (una pizca para espolvorear al servir)"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Relleno Marino de Langosta",
+        "items": [
+          "600 g de carne de langosta cocida (colas, pinzas y nudillos cortados en trozos grandes)",
+          "3 cucharadas soperas de mayonesa suave",
+          "1 vara de apio tierno cortada en cubitos milimétricos (brunoise finísima)",
+          "1 cucharada sopera de jugo fresco de limón",
+          "2 cucharadas soperas de ciboulette fresca finamente picada",
+          "Pizca de sal marina fina y pimienta blanca recién molida"
+        ]
+      },
+      {
+        "name": "Pan Brioche y Tostado",
+        "items": [
+          "4 panes de pancho estilo Nueva Inglaterra (panes brioche de apertura superior 'top-split')",
+          "4 cucharadas soperas de manteca clarificada",
+          "Páprika dulce o especias Old Bay (para espolvorear)"
+        ]
+      }
+    ],
+    "steps": [
+      "Cortá la carne de langosta en bocados generosos de dos centímetros, procurando mantener las puntas de las pinzas enteras para coronar cada porción.",
+      "En un bol frío, combiná la mayonesa con el jugo de limón, la sal, la pimienta blanca y el apio finamente picado.",
+      "Incorporá la langosta al bol y mezclá con una espátula de goma con movimientos envolventes muy suaves, asegurando que cada trozo quede apenas humedecido sin que la mayonesa tape el sabor del marisco. Llevá a la heladera 10 minutos.",
+      "Untá generosamente las dos caras exteriores planas de los panes con la manteca clarificada.",
+      "Calentá una sartén o plancha de hierro a fuego medio y dorá los panes durante dos minutos por lado hasta que adquieran un color caoba brillante y una superficie crocante.",
+      "Abrí con cuidado los panes tibios por su hendidura superior y rellenalos copiosamente con la ensalada de langosta bien fría.",
+      "Terminá espolvoreando con la ciboulette picada y una sutil pizca de páprika dulce."
+    ],
+    "step_groups": [
+      {
+        "name": "Preparación del Relleno Frío",
+        "steps": [
+          "Cortá la carne de langosta en bocados generosos de dos centímetros, procurando mantener las puntas de las pinzas enteras para coronar cada porción.",
+          "En un bol frío, combiná la mayonesa con el jugo de limón, la sal, la pimienta blanca y el apio finamente picado.",
+          "Incorporá la langosta al bol y mezclá con una espátula de goma con movimientos envolventes muy suaves, asegurando que cada trozo quede apenas humedecido sin que la mayonesa tape el sabor del marisco. Llevá a la heladera 10 minutos."
+        ]
+      },
+      {
+        "name": "Tostado y Montaje",
+        "steps": [
+          "Untá generosamente las dos caras exteriores planas de los panes con la manteca clarificada.",
+          "Calentá una sartén o plancha de hierro a fuego medio y dorá los panes durante dos minutos por lado hasta que adquieran un color caoba brillante y una superficie crocante.",
+          "Abrí con cuidado los panes tibios por su hendidura superior y rellenalos copiosamente con la ensalada de langosta bien fría.",
+          "Terminá espolvoreando con la ciboulette picada y una sutil pizca de páprika dulce."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: El contraste térmico es la ley fundamental de este sándwich: el pan debe estar crujiente y caliente por la manteca fundente, mientras que la langosta debe entrar a la mesa fresca y jugosa. Cortar la carne en trozos grandes preserva la tensión de sus fibras marinas sin desmigarse.",
+    "tags": [
+      "Sándwiches",
+      "Estados Unidos",
+      "Mariscos",
+      "Langosta",
+      "Lobster Roll",
+      "Nueva Inglaterra",
+      "Maine"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 930,
+    "title": "Shrimp Po' Boy (Estados Unidos)",
+    "original_title": "Shrimp Po' Boy (Estados Unidos)",
+    "country": "Estados Unidos",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-jA41EuUZ0vI/aw1glIc4FZI/AAAAAAAQEWo/3vKvz5Nb0JILO7Sutd5VdxFLHTI47IB9wCNcBGAsYHQ/s1600/shrimp_poboy.jpg",
+    "prep_time": "20 min",
+    "cook_time": "10 min",
+    "rest_time": "",
+    "servings": "4 porciones",
+    "calories": "580 kcal aprox. por porción",
+    "diet_badges": [
+      "Pescetariano"
+    ],
+    "story": "Nacido en Nueva Orleans durante la amarga huelga de trabajadores de tranvías de 1929, el po' boy fue creado por Benny y Clovis Martin, dos antiguos conductores reconvertidos en dueños de restaurante que prometieron alimentar gratuitamente a cualquier huelguista ('poor boy'). Servido tradicionalmente en el inimitable pan francés criollo de corteza crujiente como papel y miga etérea de pluma, se convirtió en el emblema obrero y culinario más venerado de Luisiana. En mi cocina es la celebración definitiva de la fritura crocante de mariscos.",
+    "ingredients": [
+      "600 g de camarones o colas de langostinos medianos pelados y desvenados",
+      "2 barras de pan francés estilo baguette criolla (corteza fina y crocante, miga súper aireada)",
+      "1 taza de harina de maíz fina amarilla (polenta fina)",
+      "1/2 taza de harina de trigo común",
+      "1 taza de suero de manteca (buttermilk o leche con jugo de limón)",
+      "1 cucharada sopera colmada de condimento cajún criollo (pimentón, ajo, cebolla, orégano, pimienta de cayena)",
+      "1/2 cucharadita de sal marina fina",
+      "Aceite vegetal neutro para freír c/n",
+      "1 taza de salsa rémoulade criolla de Nueva Orleans",
+      "2 tazas de lechuga iceberg o capuchina cortada en juliana fina",
+      "2 tomates maduros y firmes cortados en rodajas finas",
+      "Pepinillos encurtidos en vinagre agridulce cortados en rodajas"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Camarones y Rebozado Crocante",
+        "items": [
+          "600 g de camarones o colas de langostinos medianos pelados y desvenados",
+          "1 taza de suero de manteca (buttermilk o leche con unas gotas de limón)",
+          "1 taza de harina de maíz fina amarilla (polenta fina)",
+          "1/2 taza de harina de trigo común",
+          "1 cucharada sopera colmada de condimento cajún criollo",
+          "1/2 cucharadita de sal marina fina",
+          "Aceite vegetal neutro para freír c/n"
+        ]
+      },
+      {
+        "name": "Pan Francés Criollo y Guarnición ('Dressed')",
+        "items": [
+          "2 barras de pan francés estilo baguette criolla",
+          "1 taza de salsa rémoulade criolla de Nueva Orleans",
+          "2 tazas de lechuga iceberg cortada en juliana fina",
+          "2 tomates maduros cortados en rodajas finas",
+          "Pepinillos encurtidos en rodajas"
+        ]
+      }
+    ],
+    "steps": [
+      "Colocá los camarones limpios en un bol junto con el suero de manteca y una cucharadita de condimento cajún; dejalos marinar durante 15 minutos.",
+      "En una fuente amplia, mezclá la harina de maíz con la harina de trigo, el resto del condimento cajún y la sal fina.",
+      "Pasá los camarones escurridos por la mezcla de harinas en tandas pequeñas, sacudiendo el exceso para lograr un rebozado uniforme y seco.",
+      "Calentá abundante aceite vegetal en una sartén profunda a 180 °C. Freí los camarones durante dos a tres minutos hasta que floten dorados, crujientes e inflados. Escurrí sobre rejilla metálica.",
+      "Cortá el pan francés criollo a lo largo sin separar del todo las dos mitades. Tostá levemente el interior bajo el grill del horno.",
+      "Untá ambas caras generosamente con la salsa rémoulade criolla.",
+      "Montá al estilo tradicional ('dressed'): acomodá una base generosa de lechuga cortada finita, rodajas de tomate y pepinillos, y coroná rellenando con una montaña desbordante de camarones crujientes recién fritos. Serví de inmediato."
+    ],
+    "step_groups": [
+      {
+        "name": "Marinado y Fritura Cajún",
+        "steps": [
+          "Colocá los camarones limpios en un bol junto con el suero de manteca y una cucharadita de condimento cajún; dejalos marinar durante 15 minutos.",
+          "En una fuente amplia, mezclá la harina de maíz con la harina de trigo, el resto del condimento cajún y la sal fina.",
+          "Pasá los camarones escurridos por la mezcla de harinas en tandas pequeñas, sacudiendo el exceso para lograr un rebozado uniforme y seco.",
+          "Calentá abundante aceite vegetal en una sartén profunda a 180 °C. Freí los camarones durante dos a tres minutos hasta que floten dorados, crujientes e inflados. Escurrí sobre rejilla metálica."
+        ]
+      },
+      {
+        "name": "Armado y Presentación",
+        "steps": [
+          "Cortá el pan francés criollo a lo largo sin separar del todo las dos mitades. Tostá levemente el interior bajo el grill del horno.",
+          "Untá ambas caras generosamente con la salsa rémoulade criolla.",
+          "Montá al estilo tradicional ('dressed'): acomodá una base generosa de lechuga cortada finita, rodajas de tomate y pepinillos, y coroná rellenando con una montaña desbordante de camarones crujientes recién fritos. Serví de inmediato."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: La combinación 2:1 de harina de maíz fina y harina de trigo común crea una coraza crocante impermeable que aísla la humedad del camarón, permitiendo que la carne quede jugosa y tierna mientras el exterior mantiene un crocante seco que no se ablanda al contacto con la rémoulade.",
+    "tags": [
+      "Sándwiches",
+      "Estados Unidos",
+      "Nueva Orleans",
+      "Po Boy",
+      "Camarones",
+      "Cajún",
+      "Fritura"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 931,
+    "title": "Muffuletta (Estados Unidos)",
+    "original_title": "Muffuletta (Estados Unidos)",
+    "country": "Estados Unidos",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-blYOqJnueIw/aw1gmamc-LI/AAAAAAAQEWw/CTBGeD9AFoYzgEShsjBm97b9XhVfgtjUACNcBGAsYHQ/s1600/muffuletta.jpg",
+    "prep_time": "30 min",
+    "cook_time": "0 min",
+    "rest_time": "1 hora (prensado)",
+    "servings": "4 porciones",
+    "calories": "690 kcal aprox. por porción",
+    "diet_badges": [],
+    "story": "Creado en 1906 por el inmigrante siciliano Salvatore Lupo en Central Grocery, su tienda de ultramarinos en Decatur Street en el French Quarter de Nueva Orleans, este sándwich monumental fue pensado para los labradores y estibadores italianos que comían fiambres, queso y ensalada de aceitunas de pie en la calle. Lupo decidió abrir a la mitad un pan campesino siciliano redondo con semillas de sésamo y prensar todo junto adentro, alumbrando una de las grandes catedrales de la sándwichería mundial. Es el infaltable en mi mesa cuando compartimos almuerzos en familia.",
+    "ingredients": [
+      "1 pan muffuletta redondo con semillas de sésamo (de 22 a 25 cm de diámetro)",
+      "150 g de capocollo o bondiola curada en láminas finas",
+      "150 g de salame Génova o salame de Milán feteado fino",
+      "150 g de mortadela italiana con pistacho feteada",
+      "150 g de queso provolone picante feteado fino",
+      "150 g de queso mozzarella fresco feteado",
+      "1 taza de aceitunas verdes manzanilla descarozadas y picadas gruesas",
+      "1/2 taza de aceitunas negras tipo kalamata descarozadas y picadas",
+      "1/2 taza de giardiniera encurtida (coliflor, zanahoria y apio en vinagre picados)",
+      "2 cucharadas soperas de alcaparras escurridas",
+      "2 dientes de ajo prensados",
+      "1 cucharada sopera de orégano seco",
+      "1/3 taza de aceite de oliva virgen extra",
+      "2 cucharadas soperas de vinagre de vino tinto"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Ensalada Criolla de Aceitunas (Olive Salad)",
+        "items": [
+          "1 taza de aceitunas verdes picadas gruesas",
+          "1/2 taza de aceitunas negras picadas",
+          "1/2 taza de giardiniera encurtida picada",
+          "2 cucharadas soperas de alcaparras",
+          "2 dientes de ajo prensados",
+          "1 cucharada sopera de orégano seco",
+          "1/3 taza de aceite de oliva virgen extra",
+          "2 cucharadas soperas de vinagre de vino tinto"
+        ]
+      },
+      {
+        "name": "Fiambres, Quesos y Pan",
+        "items": [
+          "1 pan muffuletta redondo con sésamo (de 22 cm)",
+          "150 g de capocollo feteado fino",
+          "150 g de salame Génova feteado",
+          "150 g de mortadela italiana con pistacho",
+          "150 g de queso provolone picante",
+          "150 g de queso mozzarella feteado"
+        ]
+      }
+    ],
+    "steps": [
+      "En un bol mediano, mezclá las aceitunas verdes, las aceitunas negras, la giardiniera picada, las alcaparras, el ajo prensado, el orégano, el vinagre de vino y el aceite de oliva virgen extra. Dejá macerar a temperatura ambiente al menos una hora.",
+      "Cortá el pan muffuletta al medio de forma horizontal con cuchillo de sierra largo. Retirá una mínima porción de miga del centro de ambas tapas para alojar el relleno.",
+      "Esparcí la mitad de la ensalada de aceitunas junto con sus aceites especiados sobre la base del pan, empapando la miga.",
+      "Disponé capas prolijas y sucesivas en este orden: mortadela italiana, salame Génova, queso provolone picante, capocollo y finalmente queso mozzarella.",
+      "Coroná con la mitad restante de la ensalada de aceitunas sobre la superficie del queso y tapá con la mitad superior del pan.",
+      "Envolvé el sándwich firmemente en papel film o papel manteca y colocale encima una tabla de madera con peso moderado (dos latas de conserva) durante 45 minutos en un lugar fresco.",
+      "Cortá el pan redondo en cuatro cuartos triangulares y serví a temperatura ambiente."
+    ],
+    "step_groups": [
+      {
+        "name": "Maceración del Aderezo de Aceitunas",
+        "steps": [
+          "En un bol mediano, mezclá las aceitunas verdes, las aceitunas negras, la giardiniera picada, las alcaparras, el ajo prensado, el orégano, el vinagre de vino y el aceite de oliva virgen extra. Dejá macerar a temperatura ambiente al menos una hora."
+        ]
+      },
+      {
+        "name": "Armado, Prensado y Porcionado",
+        "steps": [
+          "Cortá el pan muffuletta al medio de forma horizontal con cuchillo de sierra largo. Retirá una mínima porción de miga del centro de ambas tapas para alojar el relleno.",
+          "Esparcí la mitad de la ensalada de aceitunas junto con sus aceites especiados sobre la base del pan, empapando la miga.",
+          "Disponé capas prolijas y sucesivas en este orden: mortadela italiana, salame Génova, queso provolone picante, capocollo y finalmente queso mozzarella.",
+          "Coroná con la mitad restante de la ensalada de aceitunas sobre la superficie del queso y tapá con la mitad superior del pan.",
+          "Envolvé el sándwich firmemente en papel film o papel manteca y colocale encima una tabla de madera con peso moderado (dos latas de conserva) durante 45 minutos en un lugar fresco.",
+          "Cortá el pan redondo en cuatro cuartos triangulares y serví a temperatura ambiente."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: El prensado bajo peso es el secreto físico del muffuletta; la presión gradual obliga al aceite de oliva impregnado con ajo y orégano a humedecer la miga densa del pan sin desarmarlo, soldando los fiambres con el provolone en un solo bocado firme y jugoso.",
+    "tags": [
+      "Sándwiches",
+      "Estados Unidos",
+      "Nueva Orleans",
+      "Muffuletta",
+      "Italiano",
+      "Fiambres",
+      "Aceitunas"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 932,
+    "title": "Tonkatsu Sando (Japón)",
+    "original_title": "Tonkatsu Sando (Japón)",
+    "country": "Japón",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-ElLxurxf4jg/aw1gnqZS8DI/AAAAAAAQEW4/-lM7v0svENQEfkfDmsiEAgaM7yvWfN-5wCNcBGAsYHQ/s1600/tonkatsu_sando.jpg",
+    "prep_time": "20 min",
+    "cook_time": "15 min",
+    "rest_time": "",
+    "servings": "2 porciones",
+    "calories": "620 kcal aprox. por porción",
+    "diet_badges": [],
+    "story": "Surgido en el barrio de Ueno en Tokio durante la década de 1930 en el emblemático restaurante Isen, el katsu sando fue ideado originalmente como un bocado fácil y nutritivo que las geishas y trabajadores pudieran degustar sin mancharse los dedos ni estropear su maquillaje. Símbolo indiscutido de la corriente Yōshoku (cocina occidental adaptada al paladar japonés), la unión de la milanesa de cerdo gruesa y crujiente con el esponjoso pan de leche shokupan se convirtió en el sándwich más reverenciado de las estaciones de tren y konbinis japoneses. En mi cocina es devoción pura cuando busco confort oriental.",
+    "ingredients": [
+      "2 chuletas o bifes gruesos de lomo o bondiola de cerdo de 2 cm de espesor (aprox. 180 g cada uno)",
+      "4 rebanadas gruesas de pan de leche japonés (Shokupan o pan de molde brioche blanco sin corteza)",
+      "1 taza de panko japonés auténtico (escamas de pan rallado seco)",
+      "1/2 taza de harina de trigo común",
+      "1 huevo grande batido con una cucharada de agua fría",
+      "1/4 taza de salsa tonkatsu casera o comercial",
+      "1 cucharadita de mostaza japonesa picante (Karashi) o mostaza Dijon suave",
+      "1 taza de repollo blanco cortado en hebras finísimas (chiffonade milimétrica)",
+      "Manteca a temperatura ambiente c/n (para untar el pan)",
+      "Sal marina fina y pimienta negra recién molida",
+      "Aceite vegetal neutro para freír c/n"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Katsu de Cerdo Crocante",
+        "items": [
+          "2 chuletas de lomo de cerdo gruesas de 2 cm (180 g c/u)",
+          "1 taza de panko japonés auténtico",
+          "1/2 taza de harina de trigo común",
+          "1 huevo grande batido con agua fría",
+          "Sal marina y pimienta negra recién molida",
+          "Aceite vegetal neutro para freír c/n"
+        ]
+      },
+      {
+        "name": "Pan Shokupan y Armado",
+        "items": [
+          "4 rebanadas gruesas de pan de leche japonés (shokupan)",
+          "1/4 taza de salsa tonkatsu",
+          "1 cucharadita de mostaza Karashi",
+          "1 taza de repollo blanco en hebras finísimas",
+          "Manteca a temperatura ambiente c/n"
+        ]
+      }
+    ],
+    "steps": [
+      "Hacé pequeños cortes en la fascia perimetral del cerdo para evitar que la carne se curve al freírse. Salpimentá generosamente ambas caras.",
+      "Pasá cada pieza de cerdo por la harina sacudiendo el sobrante, luego por el huevo batido y finalmente presionala con firmeza en el panko para que las escamas queden bien adheridas.",
+      "Calentá el aceite a 170 °C. Freí el katsu de 4 a 5 minutos por lado hasta que adquiera un color dorado miel profundo. Retirá y dejalo reposar sobre rejilla durante 3 minutos para que los jugos se redistribuyan y el vapor escape sin humedecer la costra.",
+      "Untá una fina película de manteca y una pizca de mostaza Karashi en la cara interna de dos rebanadas de shokupan.",
+      "Pincelá copiosamente el katsu tibio por ambas caras con la salsa tonkatsu concentrada.",
+      "Montá el katsu sobre la rebanada inferior con mostaza, cubrí con una montaña de repollo cortado finísimo y cerrá con la otra tapa de pan.",
+      "Presioná con suavidad con una tabla de madera durante dos minutos para asentar las capas. Retirá los bordes de corteza del pan con un cuchillo filoso bien limpio y seccioná el sándwich en tres rectángulos perfectos que dejen a la vista el corte rosado y crujiente."
+    ],
+    "step_groups": [
+      {
+        "name": "Empanado y Fritura del Cerdo",
+        "steps": [
+          "Hacé pequeños cortes en la fascia perimetral del cerdo para evitar que la carne se curve al freírse. Salpimentá generosamente ambas caras.",
+          "Pasá cada pieza de cerdo por la harina sacudiendo el sobrante, luego por el huevo batido y finalmente presionala con firmeza en el panko para que las escamas queden bien adheridas.",
+          "Calentá el aceite a 170 °C. Freí el katsu de 4 a 5 minutos por lado hasta que adquiera un color dorado miel profundo. Retirá y dejalo reposar sobre rejilla durante 3 minutos para que los jugos se redistribuyan y el vapor escape sin humedecer la costra."
+        ]
+      },
+      {
+        "name": "Montaje y Corte Geométrico",
+        "steps": [
+          "Untá una fina película de manteca y una pizca de mostaza Karashi en la cara interna de dos rebanadas de shokupan.",
+          "Pincelá copiosamente el katsu tibio por ambas caras con la salsa tonkatsu concentrada.",
+          "Montá el katsu sobre la rebanada inferior con mostaza, cubrí con una montaña de repollo cortado finísimo y cerrá con la otra tapa de pan.",
+          "Presioná con suavidad con una tabla de madera durante dos minutos para asentar las capas. Retirá los bordes de corteza del pan con un cuchillo filoso bien limpio y seccioná el sándwich en tres rectángulos perfectos que dejen a la vista el corte rosado y crujiente."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: Dejar reposar el cerdo sobre rejilla tres minutos antes de tocar el pan es innegociable. Si lo armás caliente de la sartén, el vapor atrapado empapa el shokupan; en cambio, tras el reposo, el pan permanece esponjoso y absorbe únicamente la salsa tonkatsu mientras el panko cruje hasta el último bocado.",
+    "tags": [
+      "Sándwiches",
+      "Japón",
+      "Tonkatsu",
+      "Katsu Sando",
+      "Shokupan",
+      "Panko",
+      "Cerdo"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 933,
+    "title": "Barros Luco (Chile)",
+    "original_title": "Barros Luco (Chile)",
+    "country": "Chile",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-7IZ0B_byVms/aw1got315xI/AAAAAAAQEXA/HkyFwYLWN7EFCj3TF7Lnww1NnLX92a3MACNcBGAsYHQ/s1600/sandwich_barros_luco.jpg",
+    "prep_time": "10 min",
+    "cook_time": "8 min",
+    "rest_time": "",
+    "servings": "2 porciones",
+    "calories": "520 kcal aprox. por porción",
+    "diet_badges": [],
+    "story": "Bautizado en honor al presidente de la República de Chile Ramón Barros Luco (quien ejerció su mandato entre 1910 y 1915), este sándwich nació en los salones del señorial Club de la Unión en Santiago, donde el mandatario acostumbraba pedir invariablemente una porción de carne caliente entre panes con queso derretido por encima. La combinación conquistó a las principales fuentes de soda del país, consolidándose como uno de los máximos patrimonios del recetario popular chileno. Es mi opción favorita cuando busco un bocado cárnico simple, contundente y jugoso.",
+    "ingredients": [
+      "350 g de bife de lomo vacuno o posta cortado en láminas finísimas (escalopas de 2 a 3 mm)",
+      "200 g de queso Chanco o queso mantecoso chileno feteado generoso (o queso Gouda de fundición cremosa)",
+      "2 panes marraqueta fresca (pan batido / francés chileno) o pan amasado",
+      "2 cucharadas soperas de manteca",
+      "1 cucharada sopera de aceite vegetal neutro",
+      "Sal marina fina y pimienta negra recién molida"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Carne y Queso Fundido",
+        "items": [
+          "350 g de bife de lomo vacuno en láminas finísimas (2 a 3 mm)",
+          "200 g de queso Chanco o mantecoso feteado",
+          "Sal marina y pimienta negra recién molida",
+          "1 cucharada sopera de aceite vegetal neutro"
+        ]
+      },
+      {
+        "name": "Panes y Tostado",
+        "items": [
+          "2 panes marraqueta o pan amasado",
+          "2 cucharadas soperas de manteca"
+        ]
+      }
+    ],
+    "steps": [
+      "Abrí las marraquetas al medio y untá las caras internas con manteca. Tostalas sobre la plancha caliente hasta dorar la miga y reservalas tibias.",
+      "Calentá una plancha de hierro o sartén pesada a fuego vivo con un hilo de aceite hasta que empiece a humear suavemente.",
+      "Disponé las láminas finas de carne en una sola capa; salpimentá en el acto y cocinalas no más de 45 a 60 segundos por lado para que sellen rápido sin perder jugosidad.",
+      "Agrupá la carne en dos porciones compactas sobre la misma plancha y cubrí inmediatamente cada montaña con abundante queso chanco feteado.",
+      "Verté una cucharada de agua en el borde de la plancha y tapá con una campana o tapa metálica durante 30 segundos para que el vapor de agua derrita el queso por completo sin sobrecocinar la carne.",
+      "Con una espátula ancha, levantá el bloque de carne y queso desbordante y traspasalo directo al pan tostado tibio para que la miga recoja todos los jugos calientes. Serví al instante."
+    ],
+    "step_groups": [
+      {
+        "name": "Cocción y Fundición al Vapor",
+        "steps": [
+          "Abrí las marraquetas al medio y untá las caras internas con manteca. Tostalas sobre la plancha caliente hasta dorar la miga y reservalas tibias.",
+          "Calentá una plancha de hierro o sartén pesada a fuego vivo con un hilo de aceite hasta que empiece a humear suavemente.",
+          "Disponé las láminas finas de carne en una sola capa; salpimentá en el acto y cocinalas no más de 45 a 60 segundos por lado para que sellen rápido sin perder jugosidad.",
+          "Agrupá la carne en dos porciones compactas sobre la misma plancha y cubrí inmediatamente cada montaña con abundante queso chanco feteado.",
+          "Verté una cucharada de agua en el borde de la plancha y tapá con una campana o tapa metálica durante 30 segundos para que el vapor de agua derrita el queso por completo sin sobrecocinar la carne.",
+          "Con una espátula ancha, levantá el bloque de carne y queso desbordante y traspasalo directo al pan tostado tibio para que la miga recoja todos los jugos calientes. Serví al instante."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: El golpe de vapor bajo campana es el truco definitivo de las mejores fuentes de soda: unas gotas de agua en la plancha crean una atmósfera saturada de vapor que funde el queso chanco en segundos mientras la carne conserva su tono rosado y sus jugos atrapados dentro del pan.",
+    "tags": [
+      "Sándwiches",
+      "Chile",
+      "Barros Luco",
+      "Carne",
+      "Queso Fundido",
+      "Marraqueta",
+      "Fuente de Soda"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 934,
+    "title": "Bocadillo de Jamón Ibérico con Tomate (España)",
+    "original_title": "Bocadillo de Jamón Ibérico con Tomate (España)",
+    "country": "España",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-9eBJVq5vqiE/aw1gpqobpdI/AAAAAAAQEXI/XH30aB3dAJ48HDTVpS_PSrH6l0FkVe9FACNcBGAsYHQ/s1600/bocadillo_jamon_iberico.jpg",
+    "prep_time": "10 min",
+    "cook_time": "0 min",
+    "rest_time": "",
+    "servings": "2 porciones",
+    "calories": "420 kcal aprox. por porción",
+    "diet_badges": [
+      "Sin Lácteos"
+    ],
+    "story": "Estandarte absoluto de la gastronomía cotidiana española y rey indiscutido de las tabernas de Madrid, Sevilla y Barcelona, el bocadillo de jamón combina la milenaria herencia de la dehesa ibérica con la sencillez del pan con tomate (*pa amb tomàquet*). Concebido originariamente en el campo para aprovechar las piezas de pan de corteza dura frotándolas con tomate maduro y aceite de oliva virgen, evolucionó hacia un bocado de culto donde la calidad de cada elemento es innegociable. En mi cocina es el rey de los aperitivos cuando busco nobleza pura sin artificios.",
+    "ingredients": [
+      "120 g de jamón ibérico de bellota cortado en láminas finas a cuchillo a temperatura ambiente",
+      "2 barras individuales de pan de cristal, pan de flauta o baguette rústica de masa madre",
+      "2 tomates de colgar maduros o tomates de rama bien carnosos",
+      "3 cucharadas soperas de aceite de oliva virgen extra de cosecha temprana (variedad Picual o Arbequina)",
+      "Pizca sutil de sal en escamas (opcional)"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Ingredientes Principales",
+        "items": [
+          "120 g de jamón ibérico de bellota en finas lonchas a temperatura ambiente",
+          "2 barras individuales de pan de cristal o pan rústico",
+          "2 tomates de colgar maduros",
+          "3 cucharadas de aceite de oliva virgen extra",
+          "Pizca de sal en escamas"
+        ]
+      }
+    ],
+    "steps": [
+      "Retirá el jamón ibérico de la heladera media hora antes para permitir que la grasa intramuscular tome temperatura ambiente y recupere su brillo y aroma sedoso.",
+      "Cortá el pan longitudinalmente al medio con cuchillo de sierra. Podés darle un golpe de horno de dos minutos únicamente para entibiar la corteza sin resecar la miga.",
+      "Cortá los tomates al medio de forma horizontal.",
+      "Restregá enérgicamente la pulpa del tomate directamente sobre la miga de ambas caras del pan, presionando con los dedos hasta que la miga quede teñida de rojo brillante y empapada de jugo y pulpa natural, descartando la piel exterior.",
+      "Regá la miga generosamente con un hilo fino continuo de aceite de oliva virgen extra.",
+      "Acomodá las lonchas finas de jamón ibérico de forma ondeada y desahogada (sin apelmazar) sobre la base del pan para que el aire circule entre las hebras.",
+      "Cerrá con la tapa de pan y disfrutá de inmediato para apreciar el crujido de la corteza con la grasa fundente del jamón."
+    ],
+    "step_groups": [
+      {
+        "name": "Preparación y Armado del Bocadillo",
+        "steps": [
+          "Retirá el jamón ibérico de la heladera media hora antes para permitir que la grasa intramuscular tome temperatura ambiente y recupere su brillo y aroma sedoso.",
+          "Cortá el pan longitudinalmente al medio con cuchillo de sierra. Podés darle un golpe de horno de dos minutos únicamente para entibiar la corteza sin resecar la miga.",
+          "Cortá los tomates al medio de forma horizontal.",
+          "Restregá enérgicamente la pulpa del tomate directamente sobre la miga de ambas caras del pan, presionando con los dedos hasta que la miga quede teñida de rojo brillante y empapada de jugo y pulpa natural, descartando la piel exterior.",
+          "Regá la miga generosamente con un hilo fino continuo de aceite de oliva virgen extra.",
+          "Acomodá las lonchas finas de jamón ibérico de forma ondeada y desahogada (sin apelmazar) sobre la base del pan para que el aire circule entre las hebras.",
+          "Cerrá con la tapa de pan y disfrutá de inmediato para apreciar el crujido de la corteza con la grasa fundente del jamón."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: Jamás tritures el tomate con procesadora ni uses salsa de tomate de lata. La fricción directa del tomate maduro contra la superficie alveolar de la miga rústica extrae el agua vegetal y los azúcares naturales mientras la celulosa de la pulpa queda incrustada en el pan, formando la emulsión perfecta con el aceite virgen extra.",
+    "tags": [
+      "Sándwiches",
+      "España",
+      "Jamón Ibérico",
+      "Bocadillo",
+      "Pan con Tomate",
+      "Aceite de Oliva",
+      "Tapas"
+    ],
+    "url": "",
+    "is_cocktail": false
+  },
+  {
+    "id": 935,
+    "title": "Sándwich de Bondiola (Argentina)",
+    "original_title": "Sándwich de Bondiola (Argentina)",
+    "country": "Argentina",
+    "category": "Sándwiches",
+    "image": "https://lh3.googleusercontent.com/-MjIzTyK2A3c/aw1gqgJgyLI/AAAAAAAQEXQ/CKMiYvfkiUQEhkhXVaiX7M3fNNbci-gVwCNcBGAsYHQ/s1600/sandwich_de_bondiola.jpg",
+    "prep_time": "15 min",
+    "cook_time": "12 min",
+    "rest_time": "",
+    "servings": "2 porciones",
+    "calories": "610 kcal aprox. por porción",
+    "diet_badges": [
+      "Sin Lácteos"
+    ],
+    "story": "Monumento popular indiscutido de la cultura urbana porteña, el sándwich de bondiola (conocido cariñosamente como 'bondipán') tiene su templo sagrado en los carritos de la Costanera Norte y Costanera Sur de Buenos Aires a orillas del Río de la Plata. Nacido como alimento al paso para trabajadores del puerto, taxistas y pescadores, su aroma inconfundible de grasa de cerdo caramelizada sobre el hierro caliente con chimichurri y jugo de limón se grabó en la memoria colectiva argentina. En mi cocina es el clásico de domingo que evoca el alma del bodegón y la parrilla al aire libre.",
+    "ingredients": [
+      "4 churrascos de bondiola de cerdo fresca cortados de 1.5 cm de espesor (aprox. 150 g cada uno)",
+      "2 panes franceses crocantes individuales (flautitas o pan criollo de corteza crujiente y miga consistente)",
+      "2 cucharadas soperas de chimichurri casero bien macerado",
+      "2 cucharadas soperas de salsa criolla fresca (cebolla, morrón rojo y verde, tomate y vinagre)",
+      "1 limón cortado en mitades (para exprimir en la plancha y sobre la carne)",
+      "1 cucharada sopera de aceite vegetal neutro o grasa vacuna",
+      "Sal gruesa o entrefina y pimienta negra recién molida"
+    ],
+    "ingredient_groups": [
+      {
+        "name": "Churrascos de Cerdo a la Chapa",
+        "items": [
+          "4 churrascos de bondiola de cerdo fresca (150 g c/u)",
+          "Sal entrefina y pimienta negra recién molida",
+          "1 limón en mitades",
+          "1 cucharada sopera de aceite vegetal o grasa vacuna"
+        ]
+      },
+      {
+        "name": "Panes y Aderezos Criollos",
+        "items": [
+          "2 panes franceses crocantes individuales",
+          "2 cucharadas soperas de chimichurri casero",
+          "2 cucharadas soperas de salsa criolla fresca"
+        ]
+      }
+    ],
+    "steps": [
+      "Calentá una plancha de hierro fundido a fuego medio-alto con una cucharada de aceite o grasa hasta que esté bien humeante.",
+      "Salpimentá los churrascos de bondiola con sal entrefina de ambos lados.",
+      "Colocá la carne en la plancha sin encimar y cocinala durante 5 a 6 minutos por lado, permitiendo que la grasa entreverada se dore intensamente y forme una costra marrón caramelizada.",
+      "Un minuto antes de retirar del fuego, exprimí con fuerza medio limón sobre los bifes en la misma chapa para que el jugo ácido desglase los sedimentos tostados de la cocción.",
+      "Abrí los panes franceses al medio y apoyá las caras internas sobre la plancha durante 30 segundos para que absorban los jugos y la grasita perfumada del cerdo.",
+      "Acomodá dos churrascos calientes y humeantes en cada pan.",
+      "Coroná generosamente con una cucharada de chimichurri y una cucharada de salsa criolla fresca escurrida. Cerrá el pan, presioná con ambas manos y serví bien caliente con gajos de limón al lado."
+    ],
+    "step_groups": [
+      {
+        "name": "Cocción a la Chapa y Desglasado",
+        "steps": [
+          "Calentá una plancha de hierro fundido a fuego medio-alto con una cucharada de aceite o grasa hasta que esté bien humeante.",
+          "Salpimentá los churrascos de bondiola con sal entrefina de ambos lados.",
+          "Colocá la carne en la plancha sin encimar y cocinala durante 5 a 6 minutos por lado, permitiendo que la grasa entreverada se dore intensamente y forme una costra marrón caramelizada.",
+          "Un minuto antes de retirar del fuego, exprimí con fuerza medio limón sobre los bifes en la misma chapa para que el jugo ácido desglase los sedimentos tostados de la cocción."
+        ]
+      },
+      {
+        "name": "Saborizado de Pan y Montaje",
+        "steps": [
+          "Abrí los panes franceses al medio y apoyá las caras internas sobre la plancha durante 30 segundos para que absorban los jugos y la grasita perfumada del cerdo.",
+          "Acomodá dos churrascos calientes y humeantes en cada pan.",
+          "Coroná generosamente con una cucharada de chimichurri y una cucharada de salsa criolla fresca escurrida. Cerrá el pan, presioná con ambas manos y serví bien caliente con gajos de limón al lado."
+        ]
+      }
+    ],
+    "notes": "Mi secreto: El golpe de limón en la plancha justo antes de sacar la bondiola produce una reacción inmediata: el ácido cítrico desglasa los azúcares y aminoácidos pegados a la chapa, emulsifica la grasa fundida y corta la pesadez del cerdo, impregnando la carne de un brillo y sabor parrillero inigualable.",
+    "tags": [
+      "Sándwiches",
+      "Argentina",
+      "Bondiola",
+      "Bondipán",
+      "Costanera",
+      "Cerdo",
+      "Parrilla",
+      "Chimichurri",
+      "Criolla"
+    ],
+    "url": "",
+    "is_cocktail": false
   }
 ]

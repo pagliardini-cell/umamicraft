@@ -9212,5 +9212,35 @@
       "200 g of good quality mayonnaise",
       "3 tablespoons tomato ketchup"
     ]
+  },
+  "926": {
+    "title_en": "Ebi Katsu Burger (Japan)",
+    "hook_en": "Born in Tokyo in 1977 by the Lotteria chain and consolidated as a cultural phenomenon throughout Japan thanks to MOS Burger and seasonal menus...",
+    "ingredients_en": [
+      "400 g of clean and deveined raw prawns",
+      "1 egg white",
+      "1 teaspoon cornstarch",
+      "1 teaspoon sake or dry white wine"
+    ]
+  },
+  "927": {
+    "title_en": "Surf and Turf Burger (United States)",
+    "hook_en": "The 'Surf and Turf' concept (the combination of red meat and noble seafood in the same dish) emerged in the steakhouses of the Atlantic coast and the casinos of...",
+    "ingredients_en": [
+      "360 g of minced meat from blend grill",
+      "Entrefine salt and freshly ground black pepper",
+      "4 slices of soft Fontina or Gouda cheese",
+      "200 g of clean, deveined prawns"
+    ]
+  },
+  "928": {
+    "title_en": "Cajun Shrimp Burger (United States)",
+    "hook_en": "Emerging in the coastal taverns of the Louisiana bayou and the shores of the Gulf of Mexico, this burger conveys the spirit and spicy seasoning of the classic...",
+    "ingredients_en": [
+      "450 g of cleaned raw shrimp",
+      "1 stalk of celery finely chopped",
+      "2 green onions, chopped",
+      "1 clove of grated garlic"
+    ]
   }
 }
