@@ -98164,5 +98164,372 @@
     ],
     "url": "",
     "is_cocktail": false
+  },
+  {
+    "id": 922,
+    "title": "Khachapuri Adjaruli (Georgia)",
+    "country": "Georgia",
+    "category": "Panadería & Masas",
+    "tags": [
+      "Georgia",
+      "Khachapuri",
+      "Adjaruli",
+      "Ayaria",
+      "Panadería",
+      "Queso",
+      "Horno",
+      "Tradicional",
+      "Cáucaso"
+    ],
+    "prep_time": "25 min (+ 1 h de levado)",
+    "cook_time": "15 min",
+    "temperature": "230°C",
+    "servings": "2 barcas individuales (2 personas)",
+    "calories": "680 kcal aprox. por barca",
+    "diet_badges": [
+      "Vegetariano"
+    ],
+    "image": "https://lh3.googleusercontent.com/-ErGyWlwMGjE/awzBeh_JI7I/AAAAAAAQEUo/087i35DnQmoVHC2KcjP41MdbJFnMlatdwCNcBGAsYHQ/s1600/khachapuri_adjaruli.jpg",
+    "story": "Originario de la región costera de Ayaria (Adjara), a orillas del Mar Negro en el suroeste de Georgia, este pan barca es el símbolo gastronómico más reverenciado del Cáucaso. La tradición oral atribuye su diseño a los antiguos marineros lazes, quienes modelaban la masa en forma de embarcación en homenaje a sus travesías marítimas, concibiendo el queso fundido burbujeante como el oleaje marino y la yema de huevo cruda central como el sol poniéndose en el horizonte. Declarado Patrimonio Cultural Inmaterial de Georgia por la UNESCO, representa el ritual de banquete comunitario más entrañable del país.",
+    "ingredient_groups": [
+      {
+        "name": "Masa fermentada de alta hidratación",
+        "ingredients": [
+          "350 g de harina de trigo 000 (de fuerza)",
+          "120 ml de agua tibia (aprox. 35°C)",
+          "100 ml de leche entera tibia",
+          "5 g de levadura seca de panadería (o 15 g de levadura fresca)",
+          "1 cucharadita de azúcar (para activar la levadura)",
+          "1 cucharadita de sal fina (6 g)",
+          "2 cucharadas de aceite de oliva o manteca fundida (20 ml)"
+        ]
+      },
+      {
+        "name": "Relleno fundente de tres quesos (Tríada estilo Sulguni)",
+        "ingredients": [
+          "250 g de queso mozzarella rallado grueso (para el hilado y elasticidad)",
+          "150 g de queso feta o quesillo desgranado (aporta la acidez láctica y salinidad del sulguni)",
+          "100 g de queso ricotta fresca o cuartirolo firme (para untuosidad y humedad)",
+          "1 huevo entero (para ligar la mezcla de quesos)",
+          "Pimienta blanca recién molida a gusto"
+        ]
+      },
+      {
+        "name": "Armado y coronación en mesa",
+        "ingredients": [
+          "1 yema batida con 1 cucharada de leche (para pincelar los bordes)",
+          "2 yemas de huevo frescas de campo a temperatura ambiente",
+          "30 g de manteca sin sal cortada en dos cubos"
+        ]
+      }
+    ],
+    "ingredients": [
+      "350 g de harina de trigo 000 (de fuerza)",
+      "120 ml de agua tibia (aprox. 35°C)",
+      "100 ml de leche entera tibia",
+      "5 g de levadura seca de panadería (o 15 g de levadura fresca)",
+      "1 cucharadita de azúcar (para activar la levadura)",
+      "1 cucharadita de sal fina (6 g)",
+      "2 cucharadas de aceite de oliva o manteca fundida (20 ml)",
+      "250 g de queso mozzarella rallado grueso",
+      "150 g de queso feta o quesillo desgranado",
+      "100 g de queso ricotta fresca o cuartirolo firme",
+      "1 huevo entero (para ligar quesos)",
+      "Pimienta blanca recién molida a gusto",
+      "1 yema batida con 1 cucharada de leche (pincelado)",
+      "2 yemas de huevo frescas de campo (coronación)",
+      "30 g de manteca sin sal en dos cubos"
+    ],
+    "step_groups": [
+      {
+        "name": "Preparación y leudado de la masa",
+        "steps": [
+          "Disolvé en un bol amplio la levadura seca y el azúcar en el agua y leche tibias; dejá reposar 10 minutos hasta que espume.",
+          "Sumá la harina tamizada con la sal y comenzá a integrar con cuchara o espátula. Agregá el aceite de oliva y volcá sobre la mesada.",
+          "Amasá con energía durante 8 a 10 minutos hasta obtener un bollo liso, suave y elástico. Si la masa se pega levemente a los dedos, humedecete las manos con unas gotas de aceite en lugar de saturar con harina.",
+          "Aceitá un recipiente hondo, colocá el bollo, cubrí con un paño húmedo y dejá leudar en un ambiente cálido durante 1 hora o hasta que duplique holgadamente su volumen."
+        ]
+      },
+      {
+        "name": "Relleno y modelado de las barcas",
+        "steps": [
+          "Rallá la mozzarella en hebras gruesas y desgraná el queso feta y la ricotta en un cuenco. Integrá con el huevo entero y pizca de pimienta blanca hasta formar una pasta cremosa y compacta.",
+          "Desgasificá la masa sobre la mesada apenas enharinada y dividila en 2 porciones iguales de aprox. 290 g. Bollá suavemente y dejá reposar 10 minutos tapados.",
+          "Estirá cada porción con palo de amasar dándole forma ovalada de unos 30 cm de largo por 20 cm de ancho y 5 mm de grosor.",
+          "Enrollá firmemente los dos laterales largos hacia el centro, dejando un canal central abierto. Pellizcá y retorcí los dos extremos opuestos para formar las puntas afiladas de la barca (navette).",
+          "Separalas levemente con las manos abriendo el centro para hacer espacio y transferí con cuidado a una placa de horno cubierta con papel manteca o espolvoreada con sémola fina."
+        ]
+      },
+      {
+        "name": "Horneado y ritual de servicio",
+        "steps": [
+          "Distribuí equitativamente el relleno de quesos en el centro de cada barca, nivelando la superficie pero dejando espacio hasta el borde superior de la masa.",
+          "Pincelá generosamente los bordes enrollados de pan con la yema batida con leche.",
+          "Llevá de inmediato a horno precalentado a 230°C (fuerte, idealmente con piedra para pizza o placa bien caliente) y horneá durante 12 a 15 minutos, hasta que el pan luzca dorado y la mezcla de quesos esté fundida y burbujeante.",
+          "Retirá la placa con precaución del horno. Con una cuchara hacé un hueco en el centro del queso caliente, depositá una yema de huevo fresca cruda y colocá al lado un cubo de manteca.",
+          "Serví de inmediato en la mesa. Para comer al auténtico estilo georgiano, cortá una de las puntas crocantes del pan y batí enérgicamente la yema, la manteca y el queso hirviendo con la punta del tenedor, creando una fondue cremosa inigualable."
+        ]
+      }
+    ],
+    "steps": [
+      "Disolvé en un bol amplio la levadura seca y el azúcar en el agua y leche tibias; dejá reposar 10 minutos hasta que espume.",
+      "Sumá la harina tamizada con la sal y comenzá a integrar con cuchara o espátula. Agregá el aceite de oliva y volcá sobre la mesada.",
+      "Amasá con energía durante 8 a 10 minutos hasta obtener un bollo liso, suave y elástico. Si la masa se pega levemente a los dedos, humedecete las manos con unas gotas de aceite en lugar de saturar con harina.",
+      "Aceitá un recipiente hondo, colocá el bollo, cubrí con un paño húmedo y dejá leudar en un ambiente cálido durante 1 hora o hasta que duplique holgadamente su volumen.",
+      "Rallá la mozzarella en hebras gruesas y desgraná el queso feta y la ricotta en un cuenco. Integrá con el huevo entero y pizca de pimienta blanca hasta formar una pasta cremosa y compacta.",
+      "Desgasificá la masa sobre la mesada apenas enharinada y dividila en 2 porciones iguales de aprox. 290 g. Bollá suavemente y dejá reposar 10 minutos tapados.",
+      "Estirá cada porción con palo de amasar dándole forma ovalada de unos 30 cm de largo por 20 cm de ancho y 5 mm de grosor.",
+      "Enrollá firmemente los dos laterales largos hacia el centro, dejando un canal central abierto. Pellizcá y retorcí los dos extremos opuestos para formar las puntas afiladas de la barca (navette).",
+      "Separalas levemente con las manos abriendo el centro para hacer espacio y transferí con cuidado a una placa de horno cubierta con papel manteca o espolvoreada con sémola fina.",
+      "Distribuí equitativamente el relleno de quesos en el centro de cada barca, nivelando la superficie pero dejando espacio hasta el borde superior de la masa.",
+      "Pincelá generosamente los bordes enrollados de pan con la yema batida con leche.",
+      "Llevá de inmediato a horno precalentado a 230°C (fuerte, idealmente con piedra para pizza o placa bien caliente) y horneá durante 12 a 15 minutos, hasta que el pan luzca dorado y la mezcla de quesos esté fundida y burbujeante.",
+      "Retirá la placa con precaución del horno. Con una cuchara hacé un hueco en el centro del queso caliente, depositá una yema de huevo fresca cruda y colocá al lado un cubo de manteca.",
+      "Serví de inmediato en la mesa. Para comer al auténtico estilo georgiano, cortá una de las puntas crocantes del pan y batí enérgicamente la yema, la manteca y el queso hirviendo con la punta del tenedor, creando una fondue cremosa inigualable."
+    ],
+    "notes": "Mi secreto para el Khachapuri Adjaruli perfecto: el verdadero queso Sulguni georgiano combina el hilado de una mozzarella fresca con la salmuera y acidez de un feta madurado. Al no conseguirlo fresco fuera del Cáucaso, la proporción exacta de dos partes de mozzarella por una de feta y una de ricotta logra el balance idéntico de grasa, elasticidad y punto justo de sal. Horneá siempre a la temperatura máxima que dé tu horno hogareño (230° a 250°C) sobre una placa precalentada; el choque térmico inicial sella la masa sin resecarla y funde el corazón del queso en minutos."
+  },
+  {
+    "id": 923,
+    "title": "Khachapuri Imeruli (Georgia)",
+    "country": "Georgia",
+    "category": "Panadería & Masas",
+    "tags": [
+      "Georgia",
+      "Khachapuri",
+      "Imeruli",
+      "Imereti",
+      "Panadería",
+      "Queso",
+      "Sartén",
+      "Horno",
+      "Tradicional"
+    ],
+    "prep_time": "20 min (+ 45 min de levado)",
+    "cook_time": "12 min",
+    "temperature": "220°C",
+    "servings": "2 panes redondos de 24 cm (4 porciones)",
+    "calories": "520 kcal aprox. por porción",
+    "diet_badges": [
+      "Vegetariano"
+    ],
+    "image": "https://lh3.googleusercontent.com/-jKeV2pNcZTI/awzBf3ehHtI/AAAAAAAQEUw/AIxNwSs_NAkb7Zxy054IomeCZ8R9EtZKACNcBGAsYHQ/s1600/khachapuri_imeruli.jpg",
+    "story": "Proveniente de la provincia de Imereti en el centro-occidente de Georgia, el Imeruli es la preparación de pan de queso más consumida a diario en todo el país. Su arraigo en la cultura y en la canasta básica es tan profundo que la Escuela Internacional de Economía de la Universidad Estatal de Tbilisi publica de forma oficial y mensual el 'Índice Khachapuri', un barómetro económico inspirado en el Índice Big Mac que mide la inflación real de Georgia a partir del costo de la harina, el queso, la manteca y los huevos necesarios para hornear este pan tradicional.",
+    "ingredient_groups": [
+      {
+        "name": "Masa tierna al yogur (estilo Matsoni)",
+        "ingredients": [
+          "350 g de harina 0000 o harina panadera",
+          "150 g de yogur natural entero sin endulzar (o kéfir/matsoni tradicional)",
+          "80 ml de agua tibia",
+          "5 g de levadura seca (o 15 g de levadura fresca)",
+          "1 cucharadita de azúcar",
+          "1 cucharadita de sal fina (5 g)",
+          "30 g de manteca derretida"
+        ]
+      },
+      {
+        "name": "Relleno tradicional de Imereti",
+        "ingredients": [
+          "300 g de queso mozzarella rallado fino",
+          "150 g de queso feta desgranado fino",
+          "1 huevo entero batido",
+          "1 pizca de sal (si el queso no fuese muy salado)"
+        ]
+      },
+      {
+        "name": "Terminación obligatoria",
+        "ingredients": [
+          "40 g de manteca derretida para pincelar en caliente"
+        ]
+      }
+    ],
+    "ingredients": [
+      "350 g de harina 0000 o harina panadera",
+      "150 g de yogur natural entero sin endulzar",
+      "80 ml de agua tibia",
+      "5 g de levadura seca (o 15 g de levadura fresca)",
+      "1 cucharadita de azúcar",
+      "1 cucharadita de sal fina (5 g)",
+      "30 g de manteca derretida (para la masa)",
+      "300 g de queso mozzarella rallado fino",
+      "150 g de queso feta desgranado fino",
+      "1 huevo entero batido",
+      "Pizca de sal",
+      "40 g de manteca derretida para pincelar"
+    ],
+    "step_groups": [
+      {
+        "name": "Amasado y descanso",
+        "steps": [
+          "Mezclá en un cuenco la levadura y el azúcar con el agua tibia; dejá activar 5 minutos.",
+          "En un bol grande integrá la harina y la sal con el yogur natural, la manteca derretida tibia y la mezcla de levadura activada.",
+          "Amasá durante 7 a 8 minutos hasta formar una masa tierna, suave y maleable. El yogur le aporta una humedad única y elasticidad superior.",
+          "Bollá, tapá con papel film o repasador y dejá levar 45 a 60 minutos hasta que duplique de tamaño."
+        ]
+      },
+      {
+        "name": "Armado de la bolsa sellada y estirado",
+        "steps": [
+          "Mezclá los quesos rallados con el huevo batido en un bol hasta formar una masa compacta. Dividí la mezcla en 2 esferas de queso compactadas con las manos de unos 230 g cada una.",
+          "Dividí la masa levada en 2 porciones iguales. Estirá cada una con palo de amasar sobre la mesada enharinada formando un círculo de unos 20 cm de diámetro.",
+          "Colocá una esfera de queso en el centro de la masa. Levantá los bordes de la masa hacia arriba, plegándolos sobre el queso como si fuera un saco o bolsita fruncida (técnica idéntica al khinkali).",
+          "Pellizcá con fuerza el nudo superior para sellar por completo el queso en el interior y retirá el excedente de masa si quedara muy grueso.",
+          "Aplastá el bollo suavemente con la palma de la mano hacia los bordes. Con el palo de amasar y pasadas muy suaves, estirá desde el centro hacia afuera hasta obtener un disco plano de unos 24 cm de diámetro y 1 cm de espesor, cuidando que no se reviente la masa."
+        ]
+      },
+      {
+        "name": "Cocción y pincelado",
+        "steps": [
+          "Hacé un pequeño pinchazo o corte de 5 mm en el centro superior para permitir que el vapor escape durante la cocción.",
+          "Opción Horno: Colocá sobre placa enharinada y horneá a 220°C durante 10 a 12 minutos hasta que la superficie esté dorada y crujiente.",
+          "Opción Sartén (tradicional de campo): Calentá una sartén de hierro o antiadherente a fuego medio sin aceite. Colocá el pan, tapá y cociná 5 minutos por lado hasta que aparezcan motas doradas y la masa esté cocida.",
+          "Apenas retires el pan del fuego, pincelá generosamente toda la superficie superior con manteca derretida. El calor residual la absorberá, dejando una corteza brillante, elástica y aromática. Serví cortado en 8 triángulos."
+        ]
+      }
+    ],
+    "steps": [
+      "Mezclá en un cuenco la levadura y el azúcar con el agua tibia; dejá activar 5 minutos.",
+      "En un bol grande integrá la harina y la sal con el yogur natural, la manteca derretida tibia y la mezcla de levadura activada.",
+      "Amasá durante 7 a 8 minutos hasta formar una masa tierna, suave y maleable. El yogur le aporta una humedad única y elasticidad superior.",
+      "Bollá, tapá con papel film o repasador y dejá levar 45 a 60 minutos hasta que duplique de tamaño.",
+      "Mezclá los quesos rallados con el huevo batido en un bol hasta formar una masa compacta. Dividí la mezcla en 2 esferas de queso compactadas con las manos de unos 230 g cada una.",
+      "Dividí la masa levada en 2 porciones iguales. Estirá cada una con palo de amasar sobre la mesada enharinada formando un círculo de unos 20 cm de diámetro.",
+      "Colocá una esfera de queso en el centro de la masa. Levantá los bordes de la masa hacia arriba, plegándolos sobre el queso como si fuera un saco o bolsita fruncida (técnica idéntica al khinkali).",
+      "Pellizcá con fuerza el nudo superior para sellar por completo el queso en el interior y retirá el excedente de masa si quedara muy grueso.",
+      "Aplastá el bollo suavemente con la palma de la mano hacia los bordes. Con el palo de amasar y pasadas muy suaves, estirá desde el centro hacia afuera hasta obtener un disco plano de unos 24 cm de diámetro y 1 cm de espesor, cuidando que no se reviente la masa.",
+      "Hacé un pequeño pinchazo o corte de 5 mm en el centro superior para permitir que el vapor escape durante la cocción.",
+      "Opción Horno: Colocá sobre placa enharinada y horneá a 220°C durante 10 a 12 minutos hasta que la superficie esté dorada y crujiente.",
+      "Opción Sartén (tradicional de campo): Calentá una sartén de hierro o antiadherente a fuego medio sin aceite. Colocá el pan, tapá y cociná 5 minutos por lado hasta que aparezcan motas doradas y la masa esté cocida.",
+      "Apenas retires el pan del fuego, pincelá generosamente toda la superficie superior con manteca derretida. El calor residual la absorberá, dejando una corteza brillante, elástica y aromática. Serví cortado en 8 triángulos."
+    ],
+    "notes": "Mi secreto para el Imeruli: la regla sagrada en Georgia es la paridad 1:1 en peso entre la masa y el relleno. Si tu bollo de masa pesa 240 gramos, la bola de queso debe pesar exactamente 240 gramos. El uso de yogur natural en el amasado relaja el gluten y permite estirar el disco con palo de amasar sin que la masa oponga resistencia ni se quiebre. Pincelar con manteca derretida ni bien sale del calor es innegociable para obtener esa corteza tierna y sedosa que no se endurece al enfriar."
+  },
+  {
+    "id": 924,
+    "title": "Khachapuri Megruli (Georgia)",
+    "country": "Georgia",
+    "category": "Panadería & Masas",
+    "tags": [
+      "Georgia",
+      "Khachapuri",
+      "Megruli",
+      "Samegrelo",
+      "Panadería",
+      "Queso",
+      "Doble Queso",
+      "Gratinado",
+      "Horno"
+    ],
+    "prep_time": "25 min (+ 50 min de levado)",
+    "cook_time": "15 min",
+    "temperature": "220°C",
+    "servings": "2 panes grandes de 26 cm (4 a 6 porciones)",
+    "calories": "610 kcal aprox. por porción",
+    "diet_badges": [
+      "Vegetariano"
+    ],
+    "image": "https://lh3.googleusercontent.com/-xy91-ZWqr1k/awzBg9au4LI/AAAAAAAQEU4/xhgUuR31rf4vdEffKCTPGIC75kR4p1D0gCNcBGAsYHQ/s1600/khachapuri_megruli.jpg",
+    "story": "Proveniente de la histórica región de Samegrelo (Mingrelia), en las tierras fértiles del noroeste de Georgia, esta es la versión más opulenta, festiva y contundente de la panadería caucásica. La cocina megruliana es reconocida unánimemente en todo el país por su intensidad de sabores, su generosidad calórica y el empleo protagónico de lácteos curados. Creado especialmente para lucirse en la 'supra' —el banquete ceremonial tradicional georgiano encabezado por el tamada o maestro de brindis—, el Megruli multiplica el deleite agregando una segunda capa exterior de queso que se gratina al horno hasta formar una costra dorada, hinchada y crocante.",
+    "ingredient_groups": [
+      {
+        "name": "Masa enriquecida para doble carga",
+        "ingredients": [
+          "400 g de harina de trigo 000 de fuerza",
+          "130 ml de leche tibia",
+          "100 ml de agua tibia",
+          "6 g de levadura seca de panadería",
+          "1 cucharadita de azúcar",
+          "1 cucharadita colmada de sal fina (7 g)",
+          "30 ml de aceite de girasol o manteca derretida"
+        ]
+      },
+      {
+        "name": "Relleno interno fundente",
+        "ingredients": [
+          "300 g de queso mozzarella rallado grueso",
+          "150 g de queso feta desgranado",
+          "50 g de queso cuartirolo o gouda rallado",
+          "1 huevo entero batido"
+        ]
+      },
+      {
+        "name": "Cubierta gratinada crocante (Sello de Samegrelo)",
+        "ingredients": [
+          "150 g de queso mozzarella rallado fino",
+          "50 g de queso parmesano o sardo finamente rallado (aporta costra dorada)",
+          "1 yema de huevo grande",
+          "1 cucharada de crema de leche o leche entera",
+          "Pizca de sal marina fina"
+        ]
+      }
+    ],
+    "ingredients": [
+      "400 g de harina de trigo 000 de fuerza",
+      "130 ml de leche tibia",
+      "100 ml de agua tibia",
+      "6 g de levadura seca de panadería",
+      "1 cucharadita de azúcar",
+      "1 cucharadita colmada de sal fina (7 g)",
+      "30 ml de aceite de girasol o manteca derretida",
+      "300 g de queso mozzarella rallado grueso",
+      "150 g de queso feta desgranado",
+      "50 g de queso cuartirolo o gouda rallado",
+      "1 huevo entero batido",
+      "150 g de queso mozzarella rallado fino (cobertura)",
+      "50 g de queso parmesano o sardo finamente rallado (cobertura)",
+      "1 yema de huevo grande (cobertura)",
+      "1 cucharada de crema de leche o leche entera (cobertura)",
+      "Pizca de sal marina fina",
+      "Manteca extra para pincelar los bordes"
+    ],
+    "step_groups": [
+      {
+        "name": "Masa y leudado",
+        "steps": [
+          "Disolvé la levadura y el azúcar en la mezcla de agua y leche tibias; dejá reposar 8 minutos.",
+          "Formá una corona con la harina y la sal sobre la mesada o en un cuenco. Verté el líquido activado junto con el aceite o manteca en el hueco central.",
+          "Integrá de adentro hacia afuera y amasá enérgicamente durante 10 minutos hasta lograr una masa lisa, suave y con buen desarrollo del gluten.",
+          "Bollá, colocá en un bol aceitado y dejá levar tapado 50 minutos hasta duplicar volumen."
+        ]
+      },
+      {
+        "name": "Armado del corazón de queso y estirado",
+        "steps": [
+          "Integrá los quesos del relleno interno (mozzarella, feta, cuartirolo) con el huevo batido y dividí en 2 esferas compactas de 250 g cada una.",
+          "En un cuenco aparte prepará la cubierta mezclando la mozzarella rallada fina, el parmesano, la yema de huevo y la cucharada de crema hasta integrar.",
+          "Dividí la masa en 2 bollos iguales. Estirá cada bollo con palo de amasar hasta formar un disco de 22 cm de diámetro.",
+          "Ubicá la esfera de queso en el medio, fruncí los extremos hacia el centro cerrando la masa en forma de saquito hermético y retorcí el nudo.",
+          "Aplastá suavemente con la palma y estirá con el palo de amasar hasta lograr un círculo parejo de unos 26 cm de diámetro y 1 cm de espesor."
+        ]
+      },
+      {
+        "name": "Coronación con doble queso y gratinado",
+        "steps": [
+          "Transferí los discos a placas de horno enharinadas o con papel manteca.",
+          "Pinchá con suavidad el centro con la punta del cuchillo para evitar que se infle como un globo durante la cocción.",
+          "Esparcí la mezcla de cubierta de queso y yema sobre toda la superficie superior de cada pan, dejando apenas 1 cm de borde libre.",
+          "Horneá a 220°C en horno precalentado durante 14 a 16 minutos, hasta que la base esté crocante y la cubierta de queso esté profundamente dorada, tostada en los bordes y con burbujas crocantes.",
+          "Retirá, pincelá los bordes descubiertos de masa con un toque de manteca fundida y serví bien caliente cortado en rebanadas generosas."
+        ]
+      }
+    ],
+    "steps": [
+      "Disolvé la levadura y el azúcar en la mezcla de agua y leche tibias; dejá reposar 8 minutos.",
+      "Formá una corona con la harina y la sal sobre la mesada o en un cuenco. Verté el líquido activado junto con el aceite o manteca en el hueco central.",
+      "Integrá de adentro hacia afuera y amasá enérgicamente durante 10 minutos hasta lograr una masa lisa, suave y con buen desarrollo del gluten.",
+      "Bollá, colocá en un bol aceitado y dejá levar tapado 50 minutos hasta duplicar volumen.",
+      "Integrá los quesos del relleno interno (mozzarella, feta, cuartirolo) con el huevo batido y dividí en 2 esferas compactas de 250 g cada una.",
+      "En un cuenco aparte prepará la cubierta mezclando la mozzarella rallada fina, el parmesano, la yema de huevo y la cucharada de crema hasta integrar.",
+      "Dividí la masa en 2 bollos iguales. Estirá cada bollo con palo de amasar hasta formar un disco de 22 cm de diámetro.",
+      "Ubicá la esfera de queso en el medio, fruncí los extremos hacia el centro cerrando la masa en forma de saquito hermético y retorcí el nudo.",
+      "Aplastá suavemente con la palma y estirá con el palo de amasar hasta lograr un círculo parejo de unos 26 cm de diámetro y 1 cm de espesor.",
+      "Transferí los discos a placas de horno enharinadas o con papel manteca.",
+      "Pinchá con suavidad el centro con la punta del cuchillo para evitar que se infle como un globo durante la cocción.",
+      "Esparcí la mezcla de cubierta de queso y yema sobre toda la superficie superior de cada pan, dejando apenas 1 cm de borde libre.",
+      "Horneá a 220°C en horno precalentado durante 14 a 16 minutos, hasta que la base esté crocante y la cubierta de queso esté profundamente dorada, tostada en los bordes y con burbujas crocantes.",
+      "Retirá, pincelá los bordes descubiertos de masa con un toque de manteca fundida y serví bien caliente cortado en rebanadas generosas."
+    ],
+    "notes": "Mi secreto para el Khachapuri Megruli: el error común al intentar gratinar queso sobre pan es esparcir mozzarella seca directamente sobre la masa; en el horno se quema antes de que la masa termine de cocinarse. Al mezclar el queso de la cubierta previamente con la yema de huevo y una cucharada de crema, la grasa y la proteína del huevo retardan el punto de tostado y permiten que el queso se infle como un soufflé crocante, logrando esa superficie dorada, ampollada y aromática digna de las mejores panaderías de Samegrelo."
   }
 ]
