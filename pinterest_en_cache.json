@@ -9172,5 +9172,35 @@
       "1 tablespoon sweet pickle relish",
       "1 teaspoon apple cider vinegar"
     ]
+  },
+  "922": {
+    "title_en": "Khachapuri Adjaruli (Georgia)",
+    "hook_en": "Originating from the coastal region of Ajaria (Adjara), on the shores of the Black Sea in southwestern Georgia, this barque bread is the most revered gastronomic symbol...",
+    "ingredients_en": [
+      "350 g wheat flour 000 (strength)",
+      "120 ml of warm water (approx. 35°C)",
+      "100 ml warm whole milk",
+      "5 g dry baker's yeast (or 15 g fresh yeast)"
+    ]
+  },
+  "923": {
+    "title_en": "Khachapuri Imeruli (Georgia)",
+    "hook_en": "Coming from the province of Imereti in west-central Georgia, Imeruli is the most consumed daily cheese bread preparation throughout the country.",
+    "ingredients_en": [
+      "350 g of 0000 flour or baking flour",
+      "150 g of unsweetened whole natural yogurt",
+      "80 ml warm water",
+      "5 g dry yeast (or 15 g fresh yeast)"
+    ]
+  },
+  "924": {
+    "title_en": "Khachapuri Megruli (Georgia)",
+    "hook_en": "Hailing from the historic region of Samegrelo (Mingrelia), in the fertile lands of northwest Georgia, this is the most opulent, festive and cont...",
+    "ingredients_en": [
+      "400g 000 strength wheat flour",
+      "130 ml warm milk",
+      "100 ml warm water",
+      "6 g dry baker's yeast"
+    ]
   }
 }
