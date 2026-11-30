@@ -9242,5 +9242,75 @@
       "2 green onions, chopped",
       "1 clove of grated garlic"
     ]
+  },
+  "929": {
+    "title_en": "Lobster Roll (United States)",
+    "hook_en": "Originating on the New England coast in the late 1920s, the lobster roll was born as a coastal tavern dish at Perry's in Milford, Connect...",
+    "ingredients_en": [
+      "600g cooked lobster meat (tails, claws and knuckles cut into large pieces)",
+      "4 New England style brioche buns (top-split brioche buns)",
+      "4 tablespoons of clarified butter",
+      "3 tablespoons of mild mayonnaise"
+    ]
+  },
+  "930": {
+    "title_en": "Shrimp Po' Boy (United States)",
+    "hook_en": "Born in New Orleans during the bitter streetcar workers' strike of 1929, the po' boy was created by Benny and Clovis Martin, two former conductors...",
+    "ingredients_en": [
+      "600 g peeled and deveined shrimp or medium prawn tails",
+      "2 loaves of Creole baguette-style French bread (thin, crispy crust, super airy crumb)",
+      "1 cup fine yellow corn flour (fine polenta)",
+      "1/2 cup plain wheat flour"
+    ]
+  },
+  "931": {
+    "title_en": "Muffuletta (United States)",
+    "hook_en": "Created in 1906 by Sicilian immigrant Salvatore Lupo at Central Grocery, his grocery store on Decatur Street in New Orleans' French Quarter...",
+    "ingredients_en": [
+      "1 round muffuletta bread with sesame seeds (22 to 25 cm in diameter)",
+      "150 g of capocollo or bondiola cured in thin slices",
+      "150 g of Genoa salami or thinly sliced ​​Milan salami",
+      "150 g Italian mortadella with sliced pistachio"
+    ]
+  },
+  "932": {
+    "title_en": "Tonkatsu Sando (Japan)",
+    "hook_en": "Emerging in the Ueno neighborhood of Tokyo during the 1930s in the iconic Isen restaurant, katsu sando was originally conceived as an easy snack...",
+    "ingredients_en": [
+      "2 thick pork loin or tenderloin chops or steaks, 2 cm thick (approx. 180 g each)",
+      "4 thick slices of Japanese milk bread (Shokupan or crustless white brioche bread)",
+      "1 cup authentic Japanese panko (dry breadcrumb flakes)",
+      "1/2 cup plain wheat flour"
+    ]
+  },
+  "933": {
+    "title_en": "Barros Luco (Chile)",
+    "hook_en": "Named in honor of the president of the Republic of Chile Ramón Barros Luco (who served in office between 1910 and 1915), this sandwich was born in the salons...",
+    "ingredients_en": [
+      "350 g of beef loin or porta steak cut into very thin slices (2 to 3 mm scallops)",
+      "200 g of Chanco cheese or generously sliced ​​buttery Chilean cheese (or creamy melted Gouda cheese)",
+      "2 fresh marraqueta breads (beaten bread / Chilean French) or kneaded bread",
+      "2 tablespoons of butter"
+    ]
+  },
+  "934": {
+    "title_en": "Iberian Ham Sandwich with Tomato (Spain)",
+    "hook_en": "Absolute standard of everyday Spanish gastronomy and undisputed king of the taverns of Madrid, Seville and Barcelona, the ham sandwich combines the m...",
+    "ingredients_en": [
+      "120 g of acorn-fed Iberian ham cut into thin slices with a knife at room temperature",
+      "2 Individual Loaves of Crystal Bread, Flute Bread or Rustic Sourdough Baguette",
+      "2 ripe hanging tomatoes or very fleshy vine tomatoes",
+      "3 tablespoons of early harvest extra virgin olive oil (Picual or Arbequina variety)"
+    ]
+  },
+  "935": {
+    "title_en": "Bondiola Sandwich (Argentina)",
+    "hook_en": "Undisputed popular monument of Buenos Aires urban culture, the bondiola sandwich (affectionately known as 'bondipán') has its sacred temple in the c...",
+    "ingredients_en": [
+      "4 fresh pork bondiola steaks cut 1.5 cm thick (approx. 150 g each)",
+      "2 individual crispy French breads (flautitas or Creole bread with a crispy crust and consistent crumb)",
+      "2 tablespoons of well-macerated homemade chimichurri",
+      "2 tablespoons of fresh Creole sauce (onion, red and green bell pepper, tomato and vinegar)"
+    ]
   }
 }
