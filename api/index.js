@@ -66,11 +66,47 @@ function makeStepName(pos, rawText) {
   return firstSentence ? `Paso ${pos}: ${firstSentence}` : `Paso ${pos}`;
 }
 
+let cachedIndexHtml = null;
+let cachedRecipes = null;
+let cachedEnCache = null;
+
+function getIndexHtml() {
+  if (!cachedIndexHtml) {
+    const indexPath = path.join(process.cwd(), 'index.html');
+    cachedIndexHtml = fs.readFileSync(indexPath, 'utf8');
+  }
+  return cachedIndexHtml;
+}
+
+function getRecipes() {
+  if (!cachedRecipes) {
+    const recipesPath = path.join(process.cwd(), 'recetas_pro.json');
+    cachedRecipes = JSON.parse(fs.readFileSync(recipesPath, 'utf8'));
+  }
+  return cachedRecipes;
+}
+
+function getEnCache() {
+  if (!cachedEnCache) {
+    cachedEnCache = {};
+    try {
+      const enCachePath = path.join(process.cwd(), 'pinterest_en_cache.json');
+      if (fs.existsSync(enCachePath)) {
+        cachedEnCache = JSON.parse(fs.readFileSync(enCachePath, 'utf8'));
+      }
+    } catch (e) {
+      console.warn('Could not load pinterest_en_cache.json:', e);
+    }
+  }
+  return cachedEnCache;
+}
+
 module.exports = (req, res) => {
   const querySlug = req.query.receta || req.query.r;
   const isEn = String(req.query.lang || '').toLowerCase() === 'en';
-  const indexPath = path.join(process.cwd(), 'index.html');
-  let html = fs.readFileSync(indexPath, 'utf8');
+  let html = getIndexHtml();
+
+  res.setHeader('Cache-Control', 'public, max-age=300, s-maxage=86400, stale-while-revalidate=604800');
 
   if (!querySlug) {
     if (isEn) {
@@ -82,20 +118,8 @@ module.exports = (req, res) => {
   }
 
   try {
-    const recipesPath = path.join(process.cwd(), 'recetas_pro.json');
-    const recipes = JSON.parse(fs.readFileSync(recipesPath, 'utf8'));
-
-    let enCache = {};
-    if (isEn) {
-      try {
-        const enCachePath = path.join(process.cwd(), 'pinterest_en_cache.json');
-        if (fs.existsSync(enCachePath)) {
-          enCache = JSON.parse(fs.readFileSync(enCachePath, 'utf8'));
-        }
-      } catch (e) {
-        console.warn('Could not load pinterest_en_cache.json:', e);
-      }
-    }
+    const recipes = getRecipes();
+    const enCache = isEn ? getEnCache() : {};
 
     let recipe = null;
     let foundSlug = querySlug;
@@ -257,7 +281,6 @@ module.exports = (req, res) => {
       ${ingredients.map(ing => `<li>${ing}</li>`).join('\n      ')}
     </ul>
   </div>`;
-      html = html.replace('</body>', `${crawlerBlock}\n</body>`);
       html = html.replace('</body>', `${crawlerBlock}\n</body>`);
     }
   } catch (err) {

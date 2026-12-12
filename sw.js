@@ -1,15 +1,13 @@
-// Service Worker de UmamiCraft (PWA v4.0 - Network First para imágenes para forzar actualización en móviles)
-const CACHE_NAME = 'umamicraft-v4.0';
+// Service Worker de UmamiCraft (PWA v4.1 - Optimizado para bajo consumo de datos)
+const CACHE_NAME = 'umamicraft-v4.1';
 const STATIC_ASSETS = [
   '/',
-  '/index.html',
   '/manifest.json?v=4',
   '/icon-192.png?v=4',
   '/icon-512.png?v=4',
   '/apple-touch-icon.png?v=4',
   '/favicon.svg?v=4',
-  '/favicon.png?v=4',
-  '/recetas_pro.json'
+  '/favicon.png?v=4'
 ];
 
 self.addEventListener('install', (event) => {

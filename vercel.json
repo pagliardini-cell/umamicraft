@@ -20,6 +20,15 @@
       ]
     },
     {
+      "source": "/(recetas_pro\\.json|sitemap.*\\.xml|feed.*\\.xml)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=300, s-maxage=86400, stale-while-revalidate=604800"
+        }
+      ]
+    },
+    {
       "source": "/(.*\\.(?:jpg|jpeg|png|webp|svg|ico|woff2))",
       "headers": [
         {
