@@ -354,7 +354,7 @@
         <div class="flex items-center justify-between gap-4 pt-2 flex-wrap">
           <div class="flex items-center gap-2 overflow-x-auto no-scrollbar py-1 select-none flex-grow" id="collectionsBar">
             <span class="text-[10px] font-bold text-zinc-400 uppercase tracking-widest mr-1.5 whitespace-nowrap">COLECCIONES:</span>
-            <button class="px-4 py-1.5 rounded-full text-xs font-bold bg-[#c8ff3b] text-[#0d0b0a] whitespace-nowrap shadow-sm hover:brightness-105 transition-all collection-chip active" data-col="all" onclick="setCollection('all', this)" id="colAllBtn">Todas (<span id="colAllBadge">935</span>)</button>
+            <button class="px-4 py-1.5 rounded-full text-xs font-bold bg-[#c8ff3b] text-[#0d0b0a] whitespace-nowrap shadow-sm hover:brightness-105 transition-all collection-chip active" data-col="all" onclick="setCollection('all', this)" id="colAllBtn">Todas (<span id="colAllBadge">936</span>)</button>
             <button class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900/80 hover:bg-zinc-800 text-zinc-300 hover:text-white border border-zinc-800 text-xs font-medium whitespace-nowrap transition-all collection-chip" data-col="autor" onclick="setCollection('autor', this)">
               <i class="fa-solid fa-award text-amber-500 text-xs"></i><span>De Autor</span>
             </button>
@@ -420,7 +420,7 @@
       <div class="flex items-center justify-between pb-6 border-b border-zinc-800/80 mb-8 flex-wrap gap-4">
         <div class="flex items-center gap-3">
           <h3 class="text-sm font-semibold tracking-wide text-zinc-400" id="recipeCounter">
-            Mostrando <span class="text-white font-bold" id="showingCount">0</span> de <span class="text-white font-bold" id="totalCount">935</span> recetas
+            Mostrando <span class="text-white font-bold" id="showingCount">0</span> de <span class="text-white font-bold" id="totalCount">936</span> recetas
           </h3>
           <button type="button" onclick="loadMoreRecipes()" id="topLoadMoreBtn" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-orange-600/20 hover:bg-orange-600 text-orange-400 hover:text-white border border-orange-500/40 text-xs font-bold transition-all shadow-sm">
             <i class="fa-solid fa-plus text-[10px]"></i> <span>Cargar +24</span>
@@ -735,6 +735,7 @@
 
     // Banderas de Países
     const COUNTRY_FLAGS = {
+      'El Salvador': 'sv',
       'Georgia': 'ge',
       'Colombia': 'co',
       'Austria': 'at',
@@ -1118,7 +1119,7 @@
     }
 
     // Carga de la Aplicación (Servidor Web y Archivo Local Robusto)
-    const CATALOG_VERSION = 'v935-e6150b57';
+    const CATALOG_VERSION = 'v936-e57dfa37';
     async function initApp() {
       // Prioritize live fetch on HTTP/HTTPS; fallback to embedded data
       if (location.protocol !== 'file:') {
