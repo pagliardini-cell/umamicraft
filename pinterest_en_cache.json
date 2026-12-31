@@ -9352,5 +9352,455 @@
       "2 cups of water",
       "1/2 cup sugar (or to taste)"
     ]
+  },
+  "940": {
+    "title_en": "Bauru (Brazil)",
+    "hook_en": "Created in 1937 in the famous Ponto Chic bar on Largo do Paissandu in São Paulo, Bauru is named after Casimiro Pinto Neto, a law student from...",
+    "ingredients_en": [
+      "2 crispy Brazilian French breads (pão francês)",
+      "240 g roast beef cooked until pink, cut into thin slices",
+      "1 firm ripe tomato cut into thin slices",
+      "4 tablespoons pickles, thinly sliced"
+    ]
+  },
+  "941": {
+    "title_en": "Chacarero (Chile)",
+    "hook_en": "Born in the traditional soda fountains and sandwich shops in the center of Santiago de Chile during the first half of the 20th century, Chacarero takes its name...",
+    "ingredients_en": [
+      "320 g of pink steak or loin steak cut into very thin churrasco (2–3 mm)",
+      "2 large, soft Chilean African breads (or round artisan hamburger bun)",
+      "1 tablespoon of neutral oil",
+      "Fine salt and freshly ground black pepper"
+    ]
+  },
+  "942": {
+    "title_en": "Italian Beef (United States)",
+    "hook_en": "Forged in the 1930s in the Italian-American working-class neighborhoods of Chicago during the Great Depression, Italian Beef was born from the custom of ...",
+    "ingredients_en": [
+      "1.2 kg of peceto, loin ball or whole roast beef",
+      "1 liter of intense meat broth",
+      "4 cloves of garlic, crushed",
+      "1 tablespoon dried oregano, 1 teaspoon dried basil, and 1 teaspoon rosemary"
+    ]
+  },
+  "943": {
+    "title_en": "Sabich (Israel)",
+    "hook_en": "Introduced to Israel during the 1940s and 1950s by the Iraqi Jewish community, Sabich was born as the traditional cold Shabbat breakfast — when ...",
+    "ingredients_en": [
+      "2 medium eggplants cut into 1 cm slices",
+      "4 hard-boiled eggs (9–10 minutes), peeled and cut into quarters or slices",
+      "4 warm, fluffy pita breads",
+      "Coarse salt and neutral oil for frying"
+    ]
+  },
+  "944": {
+    "title_en": "Pan Bagnat (France)",
+    "hook_en": "Originating from the city of Nice on the Provençal Côte d'Azur, the name Pan Bagnat literally means 'dipped bread' in the Nice dialect, alluding to the anti...",
+    "ingredients_en": [
+      "2 rustic round loaves with a firm crust (individual country bread type)",
+      "1 clove of garlic, cut in half",
+      "4 tablespoons extra virgin olive oil",
+      "1 tablespoon red wine vinegar"
+    ]
+  },
+  "945": {
+    "title_en": "Cemita Poblana (Mexico)",
+    "hook_en": "Born in the city of Puebla during the viceregal era - its name derives from the Spanish unleavened bread called 'acemita' -, Cemita Poblana evolved in the markets...",
+    "ingredients_en": [
+      "2 loaves of cemita poblana with abundant sesame seeds (or rustic brioche bread with sesame)",
+      "2 thin pork/beef buttock or loin steaks (150 g each)",
+      "1 beaten egg, 1/2 cup flour, 1 cup fine breadcrumbs",
+      "Salt, pepper, pinch of garlic powder and neutral oil for frying"
+    ]
+  },
+  "946": {
+    "title_en": "Butifarra (Peru)",
+    "hook_en": "Born in the republican Lima of the 19th century and originally linked to the bullfights of the Plaza de Acho and the old Lima taverns such as the lege...",
+    "ingredients_en": [
+      "1 kg of whole pork leg or bondiola tied with kitchen twine",
+      "2 tablespoons of ground garlic paste",
+      "2 tablespoons of annatto paste or oil (or sweet paprika with a pinch of turmeric)",
+      "1 teaspoon ground cumin, 1 teaspoon dried oregano, 1 teaspoon black pepper"
+    ]
+  },
+  "947": {
+    "title_en": "Smørrebrød (Denmark)",
+    "hook_en": "Born in 19th century Denmark as a practical lunch for workers and farmers who used dense slices of dark rye bread with butter (*...",
+    "ingredients_en": [
+      "4 thick slices of dark rye bread with seeds (rugbrød)",
+      "40 g of good quality butter at room temperature",
+      "120 g of juicy roast beef in thin slices",
+      "3 tablespoons Danish rémoulade sauce (mayonnaise, chopped pickles, capers, mild curry and mustard)"
+    ]
+  },
+  "948": {
+    "title_en": "Alfredo Sauce (Italy)",
+    "hook_en": "Created in Rome in 1908 by the restaurateur Alfredo di Lelio on Via della Scrofa to replenish his wife Ines' strength after the birth of their son, the author...",
+    "ingredients_en": [
+      "120 g of excellent quality unsalted butter (minimum 82% fat) cut into cold cubes",
+      "180 g aged Parmigiano Reggiano cheese (24 months) freshly grated very fine",
+      "1 cup starchy pasta cooking water (hot)",
+      "Freshly ground black pepper to taste and pinch of sea salt (only for the pasta water)"
+    ]
+  },
+  "949": {
+    "title_en": "Parisienne Sauce (Argentina)",
+    "hook_en": "Undisputed classic of the traditional taverns, cantinas and restaurants of Buenos Aires and Montevideo since the mid-20th century, Parisienne Sauce ref...",
+    "ingredients_en": [
+      "250 g of boneless chicken breast or leg-thigh cut into small cubes",
+      "150 g of natural cooked ham cut into cubes",
+      "200 g sliced fresh mushrooms",
+      "1 small onion or 2 stalks of green onion, finely chopped"
+    ]
+  },
+  "950": {
+    "title_en": "Scarparo Sauce (Argentina)",
+    "hook_en": "Emblem of the historic Italian-Portuguese cantinas of La Boca, Chacarita and the center of Buenos Aires, Scarparo Sauce (creole sister of *scarpariello* na...",
+    "ingredients_en": [
+      "150 g of smoked or salted bacon cut into small sticks",
+      "3 stalks of green onion (white and green part separated, finely chopped)",
+      "2 cloves of sliced garlic",
+      "400 g of good quality crushed tomatoes (or peeled and crushed plum tomatoes)"
+    ]
+  },
+  "951": {
+    "title_en": "Pink Sauce (Italy)",
+    "hook_en": "Born in the domestic kitchen and trattorias of northern and central Italy during the second half of the 20th century — and adopted with devotion throughout Latin America...",
+    "ingredients_en": [
+      "500 g of crushed perita tomato sauce (good quality passata)",
+      "200 ml fresh milk cream",
+      "1 small purple or white onion, finely chopped",
+      "2 cloves of garlic, minced"
+    ]
+  },
+  "952": {
+    "title_en": "Aglio, Olio e Peperoncino Sauce (Italy)",
+    "hook_en": "Absolute pillar of the *cucina povera* of Naples and Campania, Aglio, Olio e Peperoncino Sauce is considered by Italian cooks to be the litmus test...",
+    "ingredients_en": [
+      "80 ml of excellent quality extra virgin olive oil",
+      "5 cloves of garlic, peeled and cut into thin, even slices (without the central germ)",
+      "1 to 2 fresh red peperoncino chiles, cut into thin rings (or 1 teaspoon flaked peperoncino)",
+      "1 generous handful finely chopped flat-leaf parsley (including young stems)"
+    ]
+  },
+  "953": {
+    "title_en": "Burro e Salvia Sauce (Italy)",
+    "hook_en": "A revered classic from northern Italy—especially from Emilia-Romagna, Lombardy and Piedmont, lands of Alpine pastures and great filled pastas—the Salt...",
+    "ingredients_en": [
+      "100 g good quality unsalted butter, cubed",
+      "16 to 20 large, whole fresh sage leaves (washed and well dried)",
+      "60 g freshly grated Parmigiano Reggiano cheese",
+      "1/2 cup pasta cooking water"
+    ]
+  },
+  "954": {
+    "title_en": "Salsa alla Nerano (Italy)",
+    "hook_en": "Born in 1952 in the bay of Nerano, at the tip of the Sorrento Peninsula opposite Capri, this legendary sauce was created by Maria Grazia in her restaurant ...",
+    "ingredients_en": [
+      "500 g small, firm green zucchini (courgettes), cut into thin 2–3 mm slices",
+      "120 g Provolone del Monaco cheese (or mixture of 80 g sweet seasoned provolone + 40 g Parmigiano Reggiano) finely grated",
+      "30 g cold butter, cubed",
+      "1 whole clove of garlic, crushed and 1 large handful of fresh basil leaves"
+    ]
+  },
+  "955": {
+    "title_en": "Salsa alla Sorrentina (Italy)",
+    "hook_en": "Originating from the city of Sorrento, facing the Gulf of Naples in Campania, Salsa alla Sorrentina celebrates the three colors of the Italian flag with the...",
+    "ingredients_en": [
+      "600 g peeled San Marzano plum tomatoes (or good quality thick passata)",
+      "250 g fior di latte mozzarella or firm fresh mozzarella cut into cubes and well drained",
+      "70 g freshly grated Parmigiano Reggiano cheese",
+      "2 whole cloves of garlic, crushed"
+    ]
+  },
+  "956": {
+    "title_en": "Scarpariello Sauce (Italy)",
+    "hook_en": "Born in the popular Quartieri Spagnoli in Naples, Scarpariello Sauce ('from the cobbler') emerged as the quick Monday dish of Zapat artisans...",
+    "ingredients_en": [
+      "500 g ripe cherry tomatoes (or datterini) cut in half",
+      "50 g freshly grated Pecorino Romano cheese",
+      "50 g freshly grated Parmigiano Reggiano cheese",
+      "2 whole cloves of garlic, crushed"
+    ]
+  },
+  "957": {
+    "title_en": "Sauce con le Sarde (Italy)",
+    "hook_en": "Undisputed jewel of the gastronomy of Palermo and all of Sicily, Pasta con le Sarde has its legendary origin in the 9th century during the Arab landing in ...",
+    "ingredients_en": [
+      "400 g of fresh, clean and boneless sardine fillets",
+      "200 g fresh fennel leaves and shoots (finocchietto)",
+      "4 anchovy fillets in oil",
+      "1 white onion finely chopped"
+    ]
+  },
+  "958": {
+    "title_en": "Char Kway Teow (Singapore)",
+    "hook_en": "Born among the dock workers, fishermen and farmers of the Teochew and Hokkien Chinese community in Singapore and Penang during the 19th century, the Cha...",
+    "ingredients_en": [
+      "300 g of wide flat rice noodles (kway teow / hor fun) hydrated and well drained",
+      "180 g of clean and peeled prawns",
+      "60 g sweet Chinese sausage (lap cheong) or thinly sliced ​​bacon (optional)",
+      "2 large eggs"
+    ]
+  },
+  "959": {
+    "title_en": "Singapore Laksa (Singapore)",
+    "hook_en": "Jewel of Peranakan (nyonya) cuisine born from the encounter between Chinese immigrants and Malay culture along the Strait of Malacca, the Singapu Laksa...",
+    "ingredients_en": [
+      "3 tablespoons of Thai red curry paste (or laksa paste)",
+      "2 stalks of lemongrass, crushed",
+      "1 3cm piece of grated fresh ginger and 3 cloves of minced garlic",
+      "2 shallots or 1/2 red onion, finely chopped"
+    ]
+  },
+  "960": {
+    "title_en": "Singapore Style Noodles (Singapore)",
+    "hook_en": "Global icon of Cantonese restaurants in Hong Kong and Southeast Asia - inspired by *bihun goreng* and the Singapore spice mix -, the F...",
+    "ingredients_en": [
+      "250 g of fine rice noodles (vermicelli / bihun) soaked in warm water for 5 minutes and very well drained",
+      "200 g of cleaned small shrimp or prawns (or thin strips of chicken/pork)",
+      "2 beaten eggs",
+      "1 red bell pepper in fine julienne and 1 small onion in feather"
+    ]
+  },
+  "961": {
+    "title_en": "Bak Kut Teh (Singapore)",
+    "hook_en": "Literally 'meat bone tea', Bak Kut Teh was born in the 19th century among Hokkien and Teochew Chinese dockworkers in the ports of Singapore and Klang ...",
+    "ingredients_en": [
+      "1 kg meaty pork ribs (breast or ribs) cut into 5–6 cm pieces",
+      "2 whole heads of unpeeled garlic (only well washed and the ends cut off)",
+      "2 heaped tablespoons whole white peppercorns (coarsely crushed in mortar)",
+      "1.8 liters of water"
+    ]
+  },
+  "962": {
+    "title_en": "Nasi Lemak (Singapore)",
+    "hook_en": "Considered the great national dish shared between Malaysia and Singapore - its name means 'rich rice' or 'creamy rice' in Malay -, Nasi Lemak was born with...",
+    "ingredients_en": [
+      "2 cups of well-washed and drained jasmine rice",
+      "200 ml thick coconut milk + 250 ml water",
+      "2 knotted pandan leaves (or 2 bay leaves as an aromatic alternative)",
+      "1 3cm piece of crushed fresh ginger, 1 stalk of crushed lemongrass and 1 teaspoon of salt"
+    ]
+  },
+  "963": {
+    "title_en": "Bluefin Tuna Tartare in Four Styles (Japan)",
+    "hook_en": "Born from the encounter between the French technique of knife-cut *tartare* and the Japanese veneration for raw sashimi-quality bluefin tuna (*maguro*)...",
+    "ingredients_en": [
+      "250 g of fresh sushi-grade bluefin tuna",
+      "15 ml soy sauce",
+      "10 ml toasted sesame oil",
+      "5 ml freshly squeezed lime juice"
+    ]
+  },
+  "964": {
+    "title_en": "Yakisoba (Japan)",
+    "hook_en": "Born in the street stalls (*yatai*) of Japan during the post-war 1940s as a local adaptation of Chinese *chow mein* with Worc-type sauce...",
+    "ingredients_en": [
+      "400 g of pre-cooked noodles for yakisoba (chuka men)",
+      "200 g thinly sliced ​​pork belly or chicken breast, cut into pieces",
+      "1/4 shredded white or purple cabbage, 1 julienned carrot and small broccoli florets",
+      "2 stalks of green onion on a bias and 2 tablespoons of neutral vegetable oil"
+    ]
+  },
+  "965": {
+    "title_en": "Yaki Udon (Japan)",
+    "hook_en": "Created in 1945 in the city of Kokura (present-day Kitakyushu, Fukuoka Prefecture) by chef Yujiro Takeuchi at the Darumado restaurant, Yaki Udon south...",
+    "ingredients_en": [
+      "400 g fresh or vacuum-packed thick udon noodles",
+      "180 g coarsely minced pork or sliced ​​bacon",
+      "120 g shiitake mushrooms or sliced ​​mushrooms",
+      "2 large bok choy leaves or chopped cabbage and 2 chopped green stalks"
+    ]
+  },
+  "966": {
+    "title_en": "Curry Udon (Japan)",
+    "hook_en": "Emerged at the beginning of the 20th century during the late Meiji era in the traditional *soba* and *udon* places in the Waseda university neighborhood in Tokyo,...",
+    "ingredients_en": [
+      "700 ml of hot dashi broth (water with kombu and bonito)",
+      "2 blocks (45–50 g) Japanese curry roux (or 1 and 1/2 tbsp Japanese curry powder + 1 tbsp potato starch dissolved in cold water)",
+      "1 and 1/2 tablespoons of Japanese soy sauce and 1 tablespoon of mirin",
+      "400 g thick udon noodles"
+    ]
+  },
+  "967": {
+    "title_en": "Naporitan (Japan)",
+    "hook_en": "Created in Yokohama after the end of World War II by Shigetada Irie, executive chef of the historic New Grand Hotel —inspired by the rations of...",
+    "ingredients_en": [
+      "200 g spaghetti (medium-thick thickness, 1.8 to 1.9 mm)",
+      "4 Vienna sausages or smoked sausage, sliced ​​on the bias",
+      "1/2 white onion in feathers, 1 green bell pepper in rings and 80 g of sliced ​​mushrooms",
+      "1 clove of finely chopped garlic, 15 g of butter and 1 tablespoon of olive oil"
+    ]
+  },
+  "968": {
+    "title_en": "Dan Dan Mian (China)",
+    "hook_en": "Born in the mid-19th century in Chengdu, Sichuan province, by the street vendor Chen Baobao, the name Dan Dan Mian comes from the seesaw...",
+    "ingredients_en": [
+      "2 tablespoons of Chinese toasted sesame paste (zhīma jiàng, or tahini mixed with 1 tsp of toasted sesame oil)",
+      "2 and 1/2 tablespoons light soy sauce and 1 teaspoon dark soy sauce",
+      "1 tablespoon of Chinese Chinkiang black vinegar and 1 teaspoon of sugar",
+      "2 to 3 tablespoons Sichuan red chili oil with its crispy sediment"
+    ]
+  },
+  "969": {
+    "title_en": "Biang Biang Mian (China)",
+    "hook_en": "Originating from Xi'an, former imperial capital of the province of Shaanxi and starting point of the Silk Road, the Biang Biang Mian are named after...",
+    "ingredients_en": [
+      "300 g of strong wheat flour (000 / baking, 11–12% protein)",
+      "155 ml of water at room temperature and 1/2 teaspoon of fine salt",
+      "Neutral vegetable oil c/n (to brush the buns while resting)",
+      "4 heads of baby bok choy, cut in half"
+    ]
+  },
+  "970": {
+    "title_en": "Beef Chow Fun (China)",
+    "hook_en": "Known in Cantonese as *Gon Chau Ngau Ho* ('dry stir-fried beef rice noodles'), Beef Chow Fun is the gold standard with which restaurants...",
+    "ingredients_en": [
+      "300g loin, rump or entrail steak cut against the grain into 3mm thin slices",
+      "1 tablespoon of light soy sauce, 1 teaspoon of Shaoxing wine, 1 teaspoon of cornstarch, 1/4 tsp of baking soda (technical optional) and 1 tbsp of water + 1 tsp of oil",
+      "400 g fresh or hydrated wide rice noodles (ho fun / shahe fen)",
+      "100 g of sliced shiitake mushrooms, 1/2 onion in feathers, 150 g of bean sprouts and 4 stalks of green onion in 5 cm sticks"
+    ]
+  },
+  "971": {
+    "title_en": "Zhajiangmian (China)",
+    "hook_en": "Born in the northern province of Shandong and adopted as a signature dish in the ancient alleys (*hutongs*) of Beijing during the Qing dynasty, Zhajia...",
+    "ingredients_en": [
+      "250 g skinless pork belly cut into small 8 mm cubes",
+      "3 heaped tablespoons sweet fermented bean/wheat paste (tianmianjiang, or hoisin paste mixed with 1 tbsp yellow/brown miso paste)",
+      "1 tablespoon fermented yellow soybean paste (huangdoujiang) or dark soy sauce",
+      "2 tablespoons Shaoxing wine, 1 teaspoon sugar, 150 ml hot water"
+    ]
+  },
+  "972": {
+    "title_en": "Lo Mein (China)",
+    "hook_en": "Originating in the Cantonese tradition as *Lou Min* ('mixed or scrambled noodles'), Lo Mein traveled with immigrants from Guangdong at the end of the 10th century...",
+    "ingredients_en": [
+      "350 g fresh Chinese egg noodles (lo mein noodles)",
+      "250 g of beef tenderloin cut into thin strips (marinated for 10 minutes with 1 tsp of soy and 1/2 tsp of cornstarch)",
+      "1 cup of small broccoli florets, 100 g of snow peas and 1 finely julienned carrot",
+      "2 cloves of minced garlic, 1 teaspoon of grated ginger and 2 tablespoons of neutral oil"
+    ]
+  },
+  "973": {
+    "title_en": "Japchae (South Korea)",
+    "hook_en": "Created in 1608 at the royal court of Joseon by Yi Chung for a banquet of King Gwanghaegun — who was so amazed by the dish that he was promoted to s...",
+    "ingredients_en": [
+      "250 g Korean sweet potato starch noodles (dangmyeon)",
+      "180 g of beef tenderloin in thin strips + 4 sliced ​​shiitake mushrooms (marinated together with 1 tablespoon of soy, 1 teaspoon of sugar, 1 clove of minced garlic and 1 teaspoon of sesame oil)",
+      "150 g fresh spinach blanched 30 seconds, drained thoroughly and seasoned with a pinch of salt and sesame",
+      "1 carrot in fine julienne, 1/2 red bell pepper in strips, 1/2 white onion in feathers and 3 green stalks in sticks"
+    ]
+  },
+  "974": {
+    "title_en": "Jajangmyeon (South Korea)",
+    "hook_en": "Born in 1905 in the Chinatown of the port of Incheon in the historic Gonghwachun restaurant, founded by immigrants from Shandong who adapted their *zhajia...",
+    "ingredients_en": [
+      "4 heaped tablespoons of Korean fermented black bean paste (chunjang)",
+      "200 g pork belly cut into 1.5 cm cubes",
+      "2 large white onions and 1/2 zucchini or 1/4 cabbage cut into 1.5cm cubes",
+      "1 teaspoon chopped ginger, 1 tablespoon soy sauce, 1 tablespoon oyster sauce and 1 and 1/2 tablespoons sugar"
+    ]
+  },
+  "975": {
+    "title_en": "Jjamppong (South Korea)",
+    "hook_en": "Inseparable brother of *Jajangmyeon* in Korean-Chinese restaurants — to the point of the divided bowl *Jjamjjamyeon* for those who cannot ...",
+    "ingredients_en": [
+      "150 g of cleaned prawns, 150 g of squid rings and tentacles and 8 cleaned mussels",
+      "60 g of bacon or pork loin in thin strips (provides depth to the broth)",
+      "1 cup of cabbage in pieces, 1/2 onion in feathers, 1/2 carrot in slices and 2 stalks of green greens in pieces",
+      "3 cloves of minced garlic and 1 teaspoon of grated ginger"
+    ]
+  },
+  "976": {
+    "title_en": "Mul Naengmyeon (South Korea)",
+    "hook_en": "Documented since the 17th century in Pyongyang and Hamhung in the north of the Korean peninsula, Mul Naengmyeon was paradoxically born as a dish of full...",
+    "ingredients_en": [
+      "500 ml of clean, defatted beef brisket broth (cooked with onion, garlic and daikon radish)",
+      "200 ml cold white kimchi brine (dongchimi) or cold water with 2 tbsp rice/apple vinegar, 1 tbsp sugar, 1 tbsp light soy sauce and 1/2 tsp salt",
+      "Korean spicy mustard (yeongyeoja) and extra vinegar on the table",
+      "200g Korean thin buckwheat and starch noodles (naengmyeon)"
+    ]
+  },
+  "977": {
+    "title_en": "Bibim Guksu (South Korea)",
+    "hook_en": "Homely classic par excellence of Korean pantries since the beginning of the 20th century - also called *Goldongmyeon* in ancient royal recipe books -, and...",
+    "ingredients_en": [
+      "200 g Korean thin wheat noodles (somyeon / somen)",
+      "1/2 cup finely chopped very ripe kimchi (plus 2 tablespoons of its juice)",
+      "1/2 cucumber cut into fine julienne",
+      "2 eggs, cooked until creamy (7–8 minutes), cut in half"
+    ]
+  },
+  "978": {
+    "title_en": "Pad See Ew (Thailand)",
+    "hook_en": "Introduced to Bangkok by Chinese Teochew immigrants and adapted to Thai street recipes in the mid-20th century, Pad See Ew —literally 'jump...",
+    "ingredients_en": [
+      "350 g fresh wide rice noodles (sen yai / ho fun) or dried hydrated wide rice noodles",
+      "220 g boneless chicken leg-thigh (or pork loin) cut into thin slices",
+      "200g Chinese broccoli (gai lan) or baby broccoli/pak choi (stems thinly skewed and leaves separated)",
+      "2 large eggs, 4 cloves of coarsely chopped garlic and 2 tablespoons of neutral oil"
+    ]
+  },
+  "979": {
+    "title_en": "Bún Bò Huế (Vietnam)",
+    "hook_en": "Born in the former imperial city of Huế, capital of the Nguyễn dynasty in central Vietnam between 1802 and 1945, Bún Bò Huế reflects the refined taste, com...",
+    "ingredients_en": [
+      "800 g of bovine hock or shoulder (osobuco) and 500 g of pork knuckle or trotters/bones",
+      "5 large stalks of lemongrass, beaten and tied",
+      "1 large roasted onion, 1 5cm piece of roasted ginger and 1/4 fresh pineapple (traditional optional: tenderize and sweeten the broth)",
+      "3 liters of water, 3 tablespoons of fish sauce (nước mắm), 1 tablespoon of diluted Vietnamese fermented shrimp paste (mắm ruốc, or 2 extra tablespoons of fish sauce) and 1 tablespoon of rock or common sugar"
+    ]
+  },
+  "980": {
+    "title_en": "Bún Thịt Nướng (Vietnam)",
+    "hook_en": "Shining banner of the street cuisine of Saigon (Ho Chi Minh City) and southern Vietnam, Bún Thịt Nướng ('rice noodles with roast pork') summarizes...",
+    "ingredients_en": [
+      "500 g of bondiola or pork shoulder cut into thin 4 mm slices",
+      "2 stalks of lemongrass (only tender white core chopped very fine), 3 cloves of garlic and 2 shallots, chopped",
+      "2 tablespoons of fish sauce, 1 and 1/2 tablespoons of brown sugar or honey, 1 tablespoon of soy/oyster sauce and 1 tablespoon of neutral oil",
+      "300 g Vietnamese thin rice noodles (bún / vermicelli)"
+    ]
+  },
+  "981": {
+    "title_en": "Mie Goreng (Indonesia)",
+    "hook_en": "Born from the encounter between wheat noodles introduced by Chinese merchants from southern Fujian and the sweet and spicy seasonings of the Indonesian archipelago...",
+    "ingredients_en": [
+      "300 g yellow curly egg noodles or Asian wheat noodles",
+      "200 g of chicken breast or thigh in thin strips (and/or 100 g of cleaned prawns)",
+      "2 large eggs, 3 thinly sliced ​​shallots and 3 cloves of garlic, minced",
+      "1 and 1/2 cups shredded white cabbage and bok choy, 2 green stems, and 1 sliced fresh red chili"
+    ]
+  },
+  "982": {
+    "title_en": "Hokkien Mee (Singapore)",
+    "hook_en": "Born after the Second World War on Rochor Road by sailors and Chinese immigrants from Fujian (Hokkien) settled in the Strait of Malacca, ...",
+    "ingredients_en": [
+      "250 g of whole prawns (reserve heads and shells for the broth, clean tails for the dish)",
+      "180 g pork belly cut into cubes or sticks (to brown crispy and use its fat)",
+      "600 ml of chicken or pork broth, boiled for 15 minutes with the heads and golden shells of the prawns (strained)",
+      "350 g thick yellow alkali wheat noodles (medium hokkien noodles / udon)"
+    ]
+  },
+  "983": {
+    "title_en": "Pancit Canton (Philippines)",
+    "hook_en": "Introduced to the Philippine archipelago by Chinese traders from Fujian and Canton centuries before colonial times — the word *pancit* derives from Hokkien ...",
+    "ingredients_en": [
+      "250 g Pancit Canton-style dried wheat and egg noodles (flour sticks / dried egg noodles)",
+      "150 g of thinly sliced ​​pork or chicken loin and 150 g of clean prawns",
+      "1 sliced ​​onion, 4 cloves of chopped garlic and 2 tablespoons of neutral oil",
+      "1 and 1/2 cups of cabbage or Chinese cabbage (napa) in strips, 1 carrot in julienne, 100 g of beans or flat peas on a bias and 2 stalks of celery/green"
+    ]
+  },
+  "984": {
+    "title_en": "Vitello Tonnato (Italy)",
+    "hook_en": "Originating in the 18th century in the province of Cuneo, in Piedmont, the historic *vitel tonné* was initially born without tuna — the word *tonné* came from ...",
+    "ingredients_en": [
+      "1 kg of clean young beef breast (girello / magatello)",
+      "350 ml of dry white wine (ideal Gavi, Arneis or Sauvignon Blanc)",
+      "1 white onion with 2 cloves stuck in",
+      "1 medium carrot in pieces and 1 stalk of celery with its leaves"
+    ]
   }
 }
