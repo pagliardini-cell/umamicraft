@@ -3,10 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="referrer" content="no-referrer">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>UmamiCraft — Colección Gastronómica & Cocktails de Autor</title>
   <meta name="description" content="Colección exclusiva de recetas de autor, salsas tradicionales, pastas y coctelería internacional con paso a paso detallado.">
   <link rel="canonical" href="https://umamicraft.vercel.app/">
+  <meta name="theme-color" content="#0d0d0f">
+  <meta name="p:domain_verify" content="e7b92facc7fc33cc831b4a54be980f76">
+
+  <!-- Progressive Web App (PWA) & Favicons -->
+  <link rel="manifest" href="/manifest.json?v=4">
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=4">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png?v=4">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v=4">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=4">
+  <link rel="alternate" type="application/rss+xml" title="UmamiCraft — Recetas del Mundo (Español)" href="https://umamicraft.vercel.app/feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="UmamiCraft — World Recipes (English)" href="https://umamicraft.vercel.app/feed-en.xml">
+
+  <!-- Google tag (gtag.js) — Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-WEF6K9K64Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-WEF6K9K64Q');
+  </script>
+
+  <!-- Vercel Web Analytics -->
+  <script defer src="/_vercel/insights/script.js"></script>
 
   <!-- Google Fonts: Editorial Serif + Clean Sans -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -291,7 +314,7 @@
 
           <!-- Columna Derecha: Foto del Plato a Sangre Completa (Estilo Clásico) -->
           <div class="lg:col-span-5 relative group cursor-pointer overflow-hidden min-h-[300px] lg:min-h-full self-stretch order-first lg:order-last" id="heroImgContainer">
-            <img id="heroImg" src="" alt="Plato Destacado" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" fetchpriority="high">
+            <img id="heroImg" src="" alt="Plato Destacado" referrerpolicy="no-referrer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" fetchpriority="high">
             <div class="absolute inset-0 bg-gradient-to-t lg:bg-gradient-to-r from-[#151419] via-[#151419]/30 to-transparent pointer-events-none"></div>
           </div>
         </div>
@@ -502,7 +525,7 @@
         
         <!-- Foto Panorámica Destacada del Plato (16:9 Google CDN) -->
         <div class="relative w-full aspect-[16/9] sm:aspect-[21/9] rounded-2xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-lg">
-          <img id="modalImage" class="w-full h-full object-cover" alt="Receta" src="">
+          <img id="modalImage" referrerpolicy="no-referrer" class="w-full h-full object-cover" alt="Receta" src="">
           <div class="absolute inset-0 bg-gradient-to-t from-[#141318] via-transparent to-black/25 pointer-events-none"></div>
         </div>
 
@@ -1482,7 +1505,7 @@
           <article class="recipe-card bg-[#17161b] rounded-2xl overflow-hidden border border-zinc-800/90 flex flex-col justify-between group">
             <div>
               <div class="relative aspect-[16/10] overflow-hidden bg-zinc-900 cursor-pointer" onclick="openModal(${r.id})">
-                <img alt="${r.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" src="${r.image}">
+                <img alt="${r.title}" referrerpolicy="no-referrer" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" src="${r.image}">
                 
                 <!-- Badge País Superior Izquierdo -->
                 <span class="absolute top-3 left-3 bg-black/60 backdrop-blur-md text-[11px] font-medium text-white px-2.5 py-1 rounded-md border border-white/10 flex items-center gap-1.5 notranslate" translate="no">
@@ -1579,6 +1602,12 @@
           const slug = (typeof idToSlugMap !== 'undefined' && idToSlugMap[r.id]) ? idToSlugMap[r.id] : makeSlug(r.title);
           const cleanPath = slug ? `/receta/${slug}` : `/?receta=${r.id}`;
           history.pushState({ modalRecipeId: r.id }, '', cleanPath);
+          if (typeof gtag === 'function') {
+            gtag('event', 'page_view', {
+              page_title: document.title,
+              page_path: cleanPath
+            });
+          }
         } catch (e) {
           // file:/// protocol safety
         }

@@ -1,5 +1,5 @@
-// Service Worker de UmamiCraft (PWA v4.2 - Optimizado + sin interceptar imágenes externas CDN)
-const CACHE_NAME = 'umamicraft-v4.2';
+// Service Worker de UmamiCraft (PWA v4.3 - Optimizado + Analytics + sin interceptar imágenes externas CDN)
+const CACHE_NAME = 'umamicraft-v4.3';
 const STATIC_ASSETS = [
   '/',
   '/manifest.json?v=4',
@@ -40,8 +40,8 @@ self.addEventListener('fetch', (event) => {
   // Solo peticiones GET
   if (req.method !== 'GET') return;
 
-  // Ignorar orígenes externos (Google CDN, FlagCDN, fonts, analytics) y admin
-  if (url.origin !== self.location.origin || url.pathname.startsWith('/admin')) {
+  // Ignorar orígenes externos (Google CDN, FlagCDN, fonts, analytics), telemetría de Vercel y admin
+  if (url.origin !== self.location.origin || url.pathname.startsWith('/admin') || url.pathname.startsWith('/_vercel')) {
     return;
   }
 
